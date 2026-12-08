@@ -16,7 +16,7 @@
     var eligible=state.files.filter(function(f){return f.availability==='available'&&f.stage==='Print Ready'&&f.usage&&f.usage.production_approved;});
     panel.innerHTML='<section class="dtgi-dialog" role="dialog" aria-modal="true" aria-label="Archivos y correo"><header><h2>Archivos y correo'+(ticket?' · #'+esc(context.seq):'')+'</h2>'+button('close','Cerrar')+'</header>'+
       (state.error?'<p class="dtgi-error" role="alert">'+esc(state.error)+'</p>':'')+(state.progress?'<p role="status">'+esc(state.progress)+'</p>':'')+(state.oauthUrl?'<p><a class="btn" href="'+esc(state.oauthUrl)+'" target="_blank" rel="noopener noreferrer">Autorizar Google Workspace</a></p>':'')+
-      '<div class="dtgi-actions">'+button('refresh','Actualizar')+(admin?button('oauth','Conectar Google Workspace')+button('validate','Validar aliases')+button('sync','Sincronizar correo'):'')+'</div>'+
+      '<div class="dtgi-actions">'+button('refresh','Actualizar')+(admin?button('drive-oauth','Conectar Google Drive')+button('oauth','Conectar Google Workspace')+button('validate','Validar aliases')+button('sync','Sincronizar correo'):'')+'</div>'+
       (cfg?'<p>'+esc(cfg.domain)+' · '+(cfg.enabled?'Integraciones activas':'Pendiente de activación')+' · '+esc(cfg.connection?cfg.connection.state:'Bandejas autorizadas')+'</p>':'')+
       (admin&&cfg&&cfg.setup?'<p role="status">'+(cfg.setup.configured?'Backend de correo configurado.': 'Configuración pendiente en el servidor: '+esc(cfg.setup.missing.join(', ')))+'</p>':'')+
       (ticket?'<section><h3>Archivos del ticket</h3><form data-dtgi-form="upload"><label>Original<input type="file" name="file" required></label><label>Propósito<select name="purpose"><option value="reference">Referencia</option><option value="production_source">Original de producción</option><option value="print_ready">Print Ready</option><option value="gang_sheet">Gang sheet</option></select></label><label>Nueva versión de<select name="asset_id"><option value="">Nuevo archivo independiente</option>'+options(state.files.filter(function(f,i,a){return a.findIndex(function(x){return x.asset_id===f.asset_id;})===i;}).map(function(f){return {id:f.asset_id,filename:f.filename};}),'filename')+'</select></label><button class="btn btn-primary"'+(state.busy?' disabled':'')+'>Subir original</button></form>'+fileRows(state.files,false)+
@@ -79,7 +79,7 @@
     var selectedInbox=panel.querySelector('#dtgi-inbox');var inboxId=selectedInbox&&selectedInbox.value;
     action(async function(){
       if(a==='refresh')await load();
-      else if(a==='oauth'){var auth=await api('beginOAuth');if(!auth.url.startsWith('https://accounts.google.com/'))throw new Error('No pudimos preparar la conexión con Google.');state.oauthUrl=auth.url;state.progress='Abre Autorizar Google Workspace y después pulsa Actualizar.';}
+      else if(a==='oauth'||a==='drive-oauth'){var auth=await api('beginOAuth',{drive_only:a==='drive-oauth'});if(!auth.url.startsWith('https://accounts.google.com/'))throw new Error('No pudimos preparar la conexión con Google.');state.oauthUrl=auth.url;state.progress='Abre Autorizar Google Workspace y después pulsa Actualizar.';}
       else if(a==='sync')remember(await api('syncEmails',{idempotency_key:key()}));
       else if(a==='validate'){await api('validateAliases');await load();}
       else if(a==='history'){if(!context.customerId)throw new Error('Relaciona primero el ticket con un cliente.');state.history=await api('customerHistory',{customer_id:context.customerId});state.historyHasMore=state.history.length===50;}

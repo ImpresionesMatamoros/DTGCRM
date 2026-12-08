@@ -5,6 +5,10 @@ import { libraryMethods } from './library.mjs';
 
 const T = name => `dtg_${name}`;
 const now = () => new Date().toISOString();
+const GOOGLE_SCOPE = 'https://www.googleapis.com/auth/';
+const MAIL_SCOPES = ['gmail.modify','gmail.send','gmail.settings.basic'].map(s => GOOGLE_SCOPE + s);
+const DRIVE_SCOPE = GOOGLE_SCOPE + 'drive.file';
+export const hasMailScopes = (connection) => MAIL_SCOPES.every(scope => connection?.scopes?.includes(scope));
 export class IntegrationService {
   constructor({ admin, user, actor, storage, env, fetcher = fetch, googleFactory = null }) {
     Object.assign(this, { admin, user, actor, storage, env, fetcher });
@@ -91,8 +95,9 @@ export class IntegrationService {
     const requested=input.account_email?email(input.account_email):null;if(requested&&requested.split('@')[1]!==cfg.domain)fail('WORKSPACE_DOMAIN_MISMATCH',403);
     const state = crypto.randomUUID() + crypto.randomUUID(), verifier = crypto.randomUUID() + crypto.randomUUID();
     const stateKey = `oauth:${await digest(state)}`;
-    await this.privateSet(stateKey, { actor: this.actor, verifier, requested }, new Date(Date.now() + 600000).toISOString());
-    const scopes = ['https://www.googleapis.com/auth/gmail.modify','https://www.googleapis.com/auth/gmail.send','https://www.googleapis.com/auth/gmail.settings.basic','https://www.googleapis.com/auth/drive.file'];
+    const driveOnly = input.drive_only === true;
+    await this.privateSet(stateKey, { actor: this.actor, verifier, requested, driveOnly }, new Date(Date.now() + 600000).toISOString());
+    const scopes = driveOnly ? [DRIVE_SCOPE, 'openid', 'email'] : [...MAIL_SCOPES, DRIVE_SCOPE];
     const q = new URLSearchParams({ client_id: this.env.GOOGLE_CLIENT_ID, redirect_uri: this.env.GOOGLE_REDIRECT_URI, response_type: 'code', access_type: 'offline', prompt: 'consent select_account', ...(requested?{login_hint:requested}:{}), scope: scopes.join(' '), state, hd: cfg.domain, code_challenge: await digest(verifier), code_challenge_method: 'S256' });
     await this.audit('oauth.started'); return { url: `https://accounts.google.com/o/oauth2/v2/auth?${q}` };
   }
@@ -110,27 +115,43 @@ export class IntegrationService {
     const cfg = await this.policy();
     const res = await this.fetcher('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ code: text(code, 2000, true), client_id: this.env.GOOGLE_CLIENT_ID, client_secret: this.env.GOOGLE_CLIENT_SECRET, redirect_uri: this.env.GOOGLE_REDIRECT_URI, code_verifier: saved.verifier, grant_type: 'authorization_code' }), signal: AbortSignal.timeout(20000) });
     const tokens = await res.json(); if (!res.ok || !tokens.access_token) fail('OAUTH_EXCHANGE_FAILED', 409);
-    const granted = String(tokens.scope || '').split(' ');
-    if (['gmail.modify','gmail.send','gmail.settings.basic','drive.file'].some(s => !granted.includes(`https://www.googleapis.com/auth/${s}`))) fail('OAUTH_SCOPES_INCOMPLETE', 403);
-    const google = this.googleFactory(tokens.access_token), profile = await google.profile();
-    if (email(profile.emailAddress).split('@')[1] !== cfg.domain) fail('WORKSPACE_DOMAIN_MISMATCH', 403);
-    if(saved.requested&&saved.requested!==email(profile.emailAddress))fail('WORKSPACE_ACCOUNT_MISMATCH',409);
-    const old = await this.admin.one(T('google_connections'),[eq('account_email',email(profile.emailAddress))]);
-    const primary=await this.connection();
+    const granted = String(tokens.scope || '').split(/\s+/).filter(Boolean);
+    const needed = saved.driveOnly ? [DRIVE_SCOPE] : [...MAIL_SCOPES, DRIVE_SCOPE];
+    if (needed.some(scope => !granted.includes(scope))) fail('OAUTH_SCOPES_INCOMPLETE', 403);
+    const identityScopes = ['openid', 'email', GOOGLE_SCOPE + 'userinfo.email'];
+    if (saved.driveOnly && granted.some(scope => scope !== DRIVE_SCOPE && !identityScopes.includes(scope))) fail('OAUTH_UNEXPECTED_SCOPE', 403);
+    const google = this.googleFactory(tokens.access_token);
+    let address;
+    if (saved.driveOnly) {
+      const response = await this.fetcher('https://openidconnect.googleapis.com/v1/userinfo', { headers: { Authorization: `Bearer ${tokens.access_token}` }, signal: AbortSignal.timeout(20000) });
+      const profile = await response.json();
+      if (!response.ok || profile.email_verified !== true || profile.hd !== cfg.domain || !profile.email) fail('WORKSPACE_DOMAIN_MISMATCH', 403);
+      address = email(profile.email);
+    } else {
+      address = email((await google.profile()).emailAddress);
+    }
+    if (address.split('@')[1] !== cfg.domain) fail('WORKSPACE_DOMAIN_MISMATCH', 403);
+    if (saved.requested && saved.requested !== address) fail('WORKSPACE_ACCOUNT_MISMATCH', 409);
+    const old = await this.admin.one(T('google_connections'), [eq('account_email', address)]);
+    const primary = await this.connection();
+    if (saved.driveOnly && (hasMailScopes(old) || (primary && primary.id !== old?.id))) fail('DRIVE_CONNECTION_CONFLICT', 409);
     const oldSecret = old ? await this.privateGet(`google:${old.id}`) : null;
     if (!tokens.refresh_token && !oldSecret?.refresh_token) fail('OAUTH_OFFLINE_ACCESS_REQUIRED', 409);
     const id = old?.id || crypto.randomUUID();
     // Persist disconnected metadata first; mark connected only after encrypted tokens exist.
-    await this.admin.upsert(T('google_connections'), { id, singleton: old?old.singleton:!primary, account_email: email(profile.emailAddress), state: 'disconnected', scopes: granted, connected_by: this.actor }, 'id');
+    await this.admin.upsert(T('google_connections'), { id, singleton: old?old.singleton:!primary, account_email: address, state: 'disconnected', scopes: granted, connected_by: this.actor }, 'id');
     await this.privateSet(`google:${id}`, { ...oldSecret, ...tokens, expires_at: Date.now() + tokens.expires_in * 1000 });
     await this.admin.update(T('google_connections'), [eq('id', id)], { state: 'connected', last_error: null });
-    const primaryInbox = await this.admin.one(T('email_inboxes'), [eq('email_alias', email(profile.emailAddress))]);
-    if (!primaryInbox) await this.admin.insert(T('email_inboxes'), { connection_id:id,email_alias: email(profile.emailAddress), display_name: 'Primary Inbox', logical_inbox: 'primary', purpose: 'general', default_from_name: '956 Print', active: true });
-    await this.validateAliases(google,id); await this.audit('oauth.connected', { account: profile.emailAddress }); return { state: 'connected' };
+    if (!saved.driveOnly) {
+      const primaryInbox = await this.admin.one(T('email_inboxes'), [eq('email_alias', address)]);
+      if (!primaryInbox) await this.admin.insert(T('email_inboxes'), { connection_id:id,email_alias: address, display_name: 'Primary Inbox', logical_inbox: 'primary', purpose: 'general', default_from_name: '956 Print', active: true });
+      await this.validateAliases(google,id);
+    }
+    await this.audit('oauth.connected', { account: address, drive_only: !!saved.driveOnly }); return { state: 'connected' };
   }
   async validateAliases(google = null, connectionId = null) {
     if(google&&typeof google.listAliases!=='function')google=null;
-    if(!google){await this.requireAdmin();let total=0;for(const c of await this.admin.list(T('google_connections'),[eq('state','connected')]))total+=(await this.validateAliases(await this.google(c.id),c.id)).validated;return{validated:total};}
+    if(!google){await this.requireAdmin();let total=0;for(const c of await this.admin.list(T('google_connections'),[eq('state','connected')]))if(hasMailScopes(c))total+=(await this.validateAliases(await this.google(c.id),c.id)).validated;return{validated:total};}
     const g=google,connection=await this.connection(connectionId);if(!connection)fail('GOOGLE_NOT_CONNECTED',503);
     const aliases = (await g.listAliases()).sendAs || [];
     const cfg=await this.policy();
@@ -179,7 +200,7 @@ export class IntegrationService {
     }
     return this.enqueue('send_email', `gmail-send`, { connection_id:box.connection_id||(await this.connection())?.id,inbox_id: box.id, to: input.to, cc: input.cc || [], bcc: input.bcc || [], subject: input.subject, body: input.body, thread_id: input.thread_id || null, in_reply_to: input.in_reply_to || null, references: input.references || null }, input.idempotency_key, { ticket_id: input.ticket_id, inbox_id: box.id });
   }
-  async syncEmails(input) { await this.requireAdmin(); await this.active();const c=await this.connection(input.connection_id||null);if(c?.state!=='connected')fail('GOOGLE_NOT_CONNECTED',503);return this.enqueue('sync_email','gmail-sync:'+c.id,{connection_id:c.id},input.idempotency_key); }
+  async syncEmails(input) { await this.requireAdmin(); await this.active();const c=await this.connection(input.connection_id||null);if(c?.state!=='connected')fail('GOOGLE_NOT_CONNECTED',503);if(!hasMailScopes(c))fail('MAIL_NOT_CONNECTED',503);return this.enqueue('sync_email','gmail-sync:'+c.id,{connection_id:c.id},input.idempotency_key); }
   async getEmail(input) {
     const m = await this.user.one(T('email_messages'), [eq('id', uuid(input.message_id))]); if (!m) fail('EMAIL_UNAVAILABLE', 404);
     const message = await (await this.google(m.connection_id)).getEmail(m.external_message_id);

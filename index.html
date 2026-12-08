@@ -4586,10 +4586,10 @@ button.tk-task-open:hover{background:var(--surface-3)}
 <script src="workspace-api.js?v=1"></script>
 <link rel="stylesheet" href="client-library.css?v=2">
 <script src="library-transfer.js?v=2"></script>
-<script src="automatic-attachments.js?v=20261006-auto2"></script>
+<script src="automatic-attachments.js?v=20261208-drive1"></script>
 <script src="client-library.js?v=2"></script>
 <script src="image-thumbnails.js?v=2"></script>
-<script src="integrations.js?v=20261006-library2"></script>
+<script src="integrations.js?v=20261208-drive1"></script>
 <link rel="stylesheet" href="mail.css?v=2">
 <script src="mail.js?v=7"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" onerror="window.__dtgSupabaseLoadFailed=true"></script>
@@ -19950,7 +19950,7 @@ async function uploadOnePhoto(t, file, caption, uploadBatchId){
   try{
     var uploadActor=currentActorId(),driveAttachment=null,previewFile=file;
     if(window.DTGAutomaticAttachments&&window.DTGAutomaticAttachments.shouldDrive(file)){driveAttachment=await window.DTGAutomaticAttachments.upload(file,t);previewFile=driveAttachment.previewFile;}
-    var blob = previewFile?await resizeImageToBlob(previewFile,1280,0.8):null;
+    var blob = driveAttachment ? previewFile : (previewFile ? await resizeImageToBlob(previewFile,1280,0.8) : null);
     /* §23: bug real de la auditoría — resizeImageToBlob() SIEMPRE produce
        JPEG (y se sube con contentType: image/jpeg, línea de abajo), pero la
        extensión del PATH se derivaba del nombre original del archivo, así

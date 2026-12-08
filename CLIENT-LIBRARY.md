@@ -12,7 +12,7 @@ The legacy integration panel routes new original uploads into this library when 
 
 ## Automatic ticket attachments
 
-The ordinary ticket chat attachments and ticket photo batches now route recognized design extensions/MIME (CDR, PSD/PSB, AI, PDF, SVG, TIFF, etc.), photos >=5MiB, and other files >25MiB directly to Drive through the existing library session API. Ticket/customer scope is captured before upload. Missing clients are rejected; the original never falls back to a Supabase proxy. Files up to2GiB are admitted by the ticket chat; backend policy is still authoritative. General and personal chat attachments without ticket context retain their previous behavior.
+The ordinary ticket chat attachments and ticket photo batches now route recognized design extensions/MIME (CDR, PSD/PSB, AI, PDF, SVG, TIFF, etc.), audio and video at any size, photos at or above 1 MiB, and other files at or above 2 MiB directly to Drive through the existing library session API. Ticket/customer scope is captured before upload. Missing clients are rejected; the original never falls back to a Supabase proxy. Files up to2GiB are admitted by the ticket chat; backend policy is still authoritative. General and personal chat attachments without ticket context retain their previous behavior.
 
 Bounded-memory full hashing and persisted, actor/ticket/content/name-specific idempotency keys let message retries reuse the uploaded original. Recovery queries the provider's confirmed offset. Local storage contains keys, not owner tokens or upload capability URLs. Logout aborts work and clears memory. Compatible raster originals get <=128KiB/320px previews; only these small images travel through Storage. Original links are stored in existing references_data or bitacora payloads, with original-file RLS enforced when clicked. Private messages keep ticket_id null and use their conversation scope, as required by the existing database guard.
 
@@ -41,3 +41,10 @@ library_enabled controls the new library independently from the existing integra
 sync_interval_seconds defaults300; cron still runs each minute but dispatches the worker only for eligible work, due sync or revocations. Pending work remains eligible everyminute. Realtime remains active. Task writes refresh relevant tables. Report measured egress/log changes after a representative pilot; never claim zero logs or measured percentage savings from request counts alone.
 
 Deferred beyond the local-computer pilot: Google Picker import of existing remote files, shared-drive ownership rollout, bulk historical conversion/migration, scheduled backup restore drill and business-wide migration. Original local files are not deleted.
+
+
+## Restored project rollout
+
+The Drive-only OAuth option requests per-file Drive access and verified Workspace identity. It skips Gmail alias discovery and mailbox synchronization. This change depends on the integration tables being installed in the destination and the destination callback being registered with Google. The prerequisites SQL is specific to the restored CRM access model. Do not run the historical integration bundle in production without review of its mail schema and grants. Validate direct upload, size and checksum, ticket-authorized access, and miniatures with a synthetic file before activating routing. Historical files require a separate inventory and a verified customer/ticket mapping before copy.
+
+If any scheduler is introduced, apply retention for its execution history before enabling it. Drive routing addresses file storage. Postgres history still needs its own size checks and retention.
