@@ -4614,8 +4614,10 @@ document.documentElement.setAttribute("data-theme", "dark");
    genere sola — este archivo se sirve tal cual, sin bundler). */
 var APP_VERSION = "0.26.0";
 var APP_BUILD = "2026.09.29.ticket-ux";
-var SUPABASE_URL = "https://jpjpnxamiclvhmcywyhx.supabase.co";
-var SUPABASE_KEY = "sb_publishable_PlY_6wuWH4UDr012Re2CBA_eWg6MZBf";
+// The migration target runs without shared chat or ticket conversations.
+var DTG_CHAT_ENABLED = false;
+var SUPABASE_URL = "https://zqbichckfxuddqnzwcrx.supabase.co";
+var SUPABASE_KEY = "sb_publishable_Zj50yszPviFUJDLIpbLwWQ_s4Iui3Ac";
 var FILES_BUCKET = "ticket-files";
 /* Ronda "Fotos múltiples/Logo/Cabecera móvil/Affordances" §1-3: tope fijo y
    chico a propósito — nunca se arranca una carga silenciosa por encima de
@@ -5913,6 +5915,7 @@ async function fetchTicketMarkers(){
    de bitacora, que ya existe) sin ningún post humano, en vez de tumbar el
    arranque completo de la app por una tabla nueva opcional. */
 async function fetchTeamPosts(){
+  if(!DTG_CHAT_ENABLED) return { rows: [], missing: true };
   try{
     /* X1.9: selectAll ya revienta si la consulta falla. */
     return { rows: await selectAll("team_posts", { order: "created_at", ascending: false }), missing: false };
@@ -5921,6 +5924,7 @@ async function fetchTeamPosts(){
   }
 }
 async function fetchFeedReactions(){
+  if(!DTG_CHAT_ENABLED) return { rows: [], missing: true };
   try{
     /* X1.9: selectAll ya revienta si la consulta falla. */
     return { rows: await selectAll("feed_reactions"), missing: false };
@@ -6536,6 +6540,11 @@ var DTG_RT_TABLAS = [
   { t: "chat_read_state",que: "las lecturas del chat" },
   { t: "team_posts",     que: "los mensajes", chat: true }
 ];
+if(!DTG_CHAT_ENABLED){
+  DTG_RT_TABLAS = DTG_RT_TABLAS.filter(function(entry){
+    return !["team_posts","feed_reactions","chat_read_state"].includes(entry.t);
+  });
+}
 var DTG_RT_CANALES = {};           /* tabla -> estado/retry/canal/generación */
 var DTG_RT_STATE = "conectando";   /* conectando | vivo | parcial | caido */
 var DTG_RT_DETALLE = "";
@@ -8723,6 +8732,7 @@ function mapChatStateRow(row){
   };
 }
 async function fetchChatState(){
+  if(!DTG_CHAT_ENABLED) return Object.assign({ lastSeenAt: null, lastMentionSeenAt: null }, CHAT_PREFS_DEFAULT);
   try{
     var r = await sb.from("chat_user_state").select("*").eq("user_id", currentActorId()).maybeSingle();
     if(r.error) throw r.error;
@@ -8735,6 +8745,7 @@ async function fetchChatState(){
 }
 /* Guardar preferencias: mismo patrón optimista de siempre (X1.1). */
 async function fetchChatReadState(){
+  if(!DTG_CHAT_ENABLED) return [];
   try{
     var r = await sb.from("chat_read_state").select("*").eq("user_id", currentActorId());
     if(r.error) throw r.error;
@@ -17371,6 +17382,7 @@ function renderMain(){
       "</div>"
     );
   }
+  if(!t && !DTG_CHAT_ENABLED && !globalEphemeralHtml()) return renderTicketsExplorerView();
   if(!t){
     /* Inicio / Centro de consulta: no selecciona ni modifica ningún ticket.
        Sin nada efímero todavía, es la bienvenida de siempre; en cuanto se
@@ -17563,7 +17575,7 @@ function render(){
       "</div>" +
     "</div>" +
     renderDocModal() +
-    renderChatPrefsPanel() +
+    (DTG_CHAT_ENABLED ? renderChatPrefsPanel() : "") +
     renderNotificationCenter() +
     astraReviewOverlay() +
     renderDocShareSheet() +
@@ -26938,6 +26950,7 @@ document.addEventListener("keydown", function(e){
 var ASTRA_CONVERSATIONS_AVAILABLE = false;
 var TICKET_CHAT_AVAILABLE = false;
 async function fetchAstraConversations(){
+  if(!DTG_CHAT_ENABLED) return [];
   var r = await sb.from("chat_conversations").select("id,kind,ticket_id,member_a,member_b,created_at");
   TICKET_CHAT_AVAILABLE=!r.error;
   if(r.error)r=await sb.from("chat_conversations").select("*");
@@ -26946,10 +26959,12 @@ async function fetchAstraConversations(){
   return r.data || [];
 }
 async function fetchAstraLinks(){
+  if(!DTG_CHAT_ENABLED) return [];
   var r = await sb.from('chat_ticket_links').select('*');
   return r.error ? [] : (r.data || []);
 }
 async function fetchAstraLater(){
+  if(!DTG_CHAT_ENABLED) return [];
   var r = await sb.from('chat_later').select('*');
   return r.error ? [] : (r.data || []);
 }
@@ -27955,8 +27970,8 @@ window.addEventListener('blur',chatTouchReset);
 setInterval(function(){chatRefreshReceipts();},30000);
 
 /* Chat has two screens: inbox and focused conversation. Existing mutations remain shared. */
-function waHome(){return !UI.mainView&&!UI.selectedTicketId&&!globalEphemeralHtml();}
-function waOpen(){return !!(UI.waChatOpen||UI.astraConversationId||UI.astraThreadRoot);}
+function waHome(){return DTG_CHAT_ENABLED&&!UI.mainView&&!UI.selectedTicketId&&!globalEphemeralHtml();}
+function waOpen(){return DTG_CHAT_ENABLED&&!!(UI.waChatOpen||UI.astraConversationId||UI.astraThreadRoot);}
 function waProfile(id){return (STATE.profiles||[]).find(function(p){return p.id===id;});}
 function waAvatar(name,id){return personAvatar(name,{size:"lg",profileId:id});}
 function waDate(iso){
