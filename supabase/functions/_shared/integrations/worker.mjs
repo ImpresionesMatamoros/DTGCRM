@@ -1,3 +1,4 @@
+import { hasMailScopes } from './service.mjs';
 import { IntegrationError, fail, messageMetadata, vendorEligibility, buildMime, seal, unseal, retryDelay } from './core.mjs';
 import { eq } from './store.mjs';
 import { readLimited } from './google.mjs';
@@ -217,7 +218,7 @@ export class IntegrationWorker {
     }
   }
   async scheduleSync() {
-    for(const connection of await this.db.list(T('google_connections'),[eq('state','connected')]))await this.scheduleConnectionSync(connection);
+    for(const connection of await this.db.list(T('google_connections'),[eq('state','connected')]))if(hasMailScopes(connection))await this.scheduleConnectionSync(connection);
   }
   async reconcileLibraryGrants() {
     if(!(await this.s.policy()).library_enabled)return;

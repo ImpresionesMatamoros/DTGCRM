@@ -2,7 +2,29 @@
 var bridge,epoch=0,controller=new AbortController(),pending=new Map();
 var design=/\.(cdr|cdt|cpt|cmx|psd|psb|psdt|ai|ait|eps|ps|indd|idml|xd|afdesign|afphoto|afpub|xcf|sketch|pdf|svg|svgz|tif|tiff|raw|dng|nef|cr2|cr3|arw|orf|raf|heic|heif)$/i;
 var designMime=/^(image\/(vnd\.adobe\.photoshop|photoshop|x-photoshop|tiff|svg\+xml|heic|heif)|application\/(pdf|postscript|vnd\.corel-draw|x-coreldraw|x-photoshop))$/i;
-function shouldDrive(file){return !!file&&(design.test(file.name||'')||designMime.test(file.type||'')||file.size>25*1048576||(/^image\//i.test(file.type||'')||/\.(jpe?g|png|webp|gif|bmp)$/i.test(file.name||''))&&file.size>=5*1048576);}
+var MIB=1024*1024,MAX_PREVIEW_BYTES=128*1024;
+var photoExtension=/\.(jpe?g|png|webp|gif|bmp|avif)$/i;
+var mediaExtension=/\.(mp4|m4v|webm|mov|mkv|avi|mp3|m4a|wav|flac|ogg|aac)$/i;
+function shouldDrive(file){
+ if(!file)return false;
+ var name=file.name||'',type=file.type||'';
+ return design.test(name)||designMime.test(type)||mediaExtension.test(name)||/^(video|audio)\//i.test(type)
+   ||file.size>=2*MIB
+   ||file.size>=MIB&&(/^image\//i.test(type)||photoExtension.test(name));
+}
+async function boundedJpeg(source,width,height){
+ if(!width||!height)return null;
+ var scale=Math.min(1,320/Math.max(width,height));
+ var canvas=document.createElement('canvas');
+ canvas.width=Math.max(1,Math.round(width*scale));
+ canvas.height=Math.max(1,Math.round(height*scale));
+ canvas.getContext('2d').drawImage(source,0,0,canvas.width,canvas.height);
+ for(var quality of [.8,.65,.5]){
+  var blob=await new Promise(function(done){canvas.toBlob(done,'image/jpeg',quality);});
+  if(blob&&blob.size<=MAX_PREVIEW_BYTES)return new File([blob],'preview.jpg',{type:'image/jpeg'});
+ }
+ return null;
+}
 function reset(){epoch++;controller.abort();controller=new AbortController();pending.clear();}
 async function preview(file){
  var type=file.type||'',name=file.name||'';
@@ -23,18 +45,10 @@ async function preview(file){
    });
    video.currentTime=Math.min(2,video.duration||0);
    await new Promise(function(res){video.addEventListener('seeked',res,{once:true});setTimeout(res,2000);});
-   var scale=Math.min(1,1280/Math.max(video.videoWidth||1,video.videoHeight||1));
-   var c=document.createElement('canvas');c.width=Math.max(1,Math.round((video.videoWidth||640)*scale));c.height=Math.max(1,Math.round((video.videoHeight||360)*scale));
-   c.getContext('2d').drawImage(video,0,0,c.width,c.height);
-   var blob=await new Promise(function(done){c.toBlob(done,'image/jpeg',.85);});
-   return blob&&blob.size<=1048576?new File([blob],'preview.jpg',{type:'image/jpeg'}):null;
+   return await boundedJpeg(video,video.videoWidth,video.videoHeight);
   }else{
    var img=new Image();img.src=url;await img.decode();
-   var scale=Math.min(1,1280/Math.max(img.naturalWidth,img.naturalHeight));
-   var c=document.createElement('canvas');c.width=Math.max(1,Math.round(img.naturalWidth*scale));c.height=Math.max(1,Math.round(img.naturalHeight*scale));
-   c.getContext('2d').drawImage(img,0,0,c.width,c.height);
-   var blob=await new Promise(function(done){c.toBlob(done,'image/jpeg',.90);});
-   return blob&&blob.size<=1048576?new File([blob],'preview.jpg',{type:'image/jpeg'}):null;
+   return await boundedJpeg(img,img.naturalWidth,img.naturalHeight);
   }
  }catch{return null;}finally{URL.revokeObjectURL(url);}
 }
