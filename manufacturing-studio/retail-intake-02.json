@@ -1,0 +1,3502 @@
+{
+  "sources": {
+    "odlam": {
+      "url": "https://www.officedepot.com/b/laminating-supplies/Categories--Laminating_Supplies/N-1505118",
+      "title": "Laminating supplies",
+      "supplier": "Office Depot"
+    },
+    "odfoam": {
+      "url": "https://www.officedepot.com/b/project-and-display-boards/Board_Type--Foam_Board/N-1710",
+      "title": "Foam board",
+      "supplier": "Office Depot"
+    },
+    "odcard": {
+      "url": "https://www.officedepot.com/b/cardstock/Availability--Delivery/Total_Quantity--250_Sheets/N-549819",
+      "title": "Cardstock, packs of 250",
+      "supplier": "Office Depot"
+    },
+    "odwhite": {
+      "url": "https://www.officedepot.com/b/cardstock/colors--white/N-549819",
+      "title": "White cardstock",
+      "supplier": "Office Depot"
+    },
+    "odledger": {
+      "url": "https://www.officedepot.com/b/cardstock/Availability--Delivery/Featured_Items--Select_Member_Price/N-549819",
+      "title": "Ledger cardstock",
+      "supplier": "Office Depot"
+    },
+    "odphoto": {
+      "url": "https://www.officedepot.com/b/photo-printer-paper/Total_Quantity--50_Sheets/N-530749",
+      "title": "Photo paper, packs of 50",
+      "supplier": "Office Depot"
+    },
+    "odshipping": {
+      "url": "https://www.officedepot.com/b/mailing-packing-and-shipping/Units--Case/N-3912",
+      "title": "Shipping supplies",
+      "supplier": "Office Depot"
+    },
+    "odmailers": {
+      "url": "https://www.officedepot.com/b/mailing-packing-and-shipping/Categories--Bubble_Mailers/N-3912",
+      "title": "Bubble mailers",
+      "supplier": "Office Depot"
+    },
+    "odtransfers": {
+      "url": "https://www.officedepot.com/b/craft-and-tissue-paper/Product_Type--Printable_Iron_On_Transfer/N-1824162?page=5",
+      "title": "Craft media and transfers",
+      "supplier": "Office Depot"
+    },
+    "mltumblers": {
+      "url": "https://listado.mercadolibre.com.mx/termo-sublimable-20-oz",
+      "title": "20 oz sublimation tumblers",
+      "supplier": "Mercado Libre"
+    },
+    "mltumblers2": {
+      "url": "https://listado.mercadolibre.com.mx/tazas-para-sublimar-vaso-termo-sublimaci%C3%B3n-20oz",
+      "title": "20 oz tumblers, other listings",
+      "supplier": "Mercado Libre"
+    },
+    "mlmugs": {
+      "url": "https://listado.mercadolibre.com.mx/tazas-blancas-para-sublimacion.-caja-36-tazas.-11-onzas",
+      "title": "Ceramic mugs",
+      "supplier": "Mercado Libre"
+    },
+    "mlmugs2": {
+      "url": "https://listado.mercadolibre.com.mx/caja-36-tazas",
+      "title": "Sublimation mugs, carton offers",
+      "supplier": "Mercado Libre"
+    },
+    "mlslip": {
+      "url": "https://listado.mercadolibre.com.mx/pantuflas-mujer-para-boda",
+      "title": "Blank event slippers",
+      "supplier": "Mercado Libre"
+    },
+    "mlcaps": {
+      "url": "https://listado.mercadolibre.com.mx/12-gorras-para-sublimar",
+      "title": "Blank caps, multi-packs",
+      "supplier": "Mercado Libre"
+    },
+    "mlcaps2": {
+      "url": "https://listado.mercadolibre.com.mx/gorras-para-sublimar-blanca",
+      "title": "Blank caps, white and other colors",
+      "supplier": "Mercado Libre"
+    },
+    "mlncr": {
+      "url": "https://listado.mercadolibre.com.mx/papel-autocopiante-ncr",
+      "title": "Carbonless NCR sets",
+      "supplier": "Mercado Libre"
+    },
+    "mlpaper": {
+      "url": "https://listado.mercadolibre.com.mx/hoja-de-sublimacion",
+      "title": "Sublimation paper",
+      "supplier": "Mercado Libre"
+    },
+    "mladhesive": {
+      "url": "https://listado.mercadolibre.com.mx/papel-adhesivo-para-sublimar",
+      "title": "Adhesive and sublimation paper",
+      "supplier": "Mercado Libre"
+    },
+    "mlinsumos": {
+      "url": "https://listado.mercadolibre.com.mx/insumos-para-sublimacion",
+      "title": "Sublimation supplies",
+      "supplier": "Mercado Libre"
+    },
+    "mlvinylshop": {
+      "url": "https://www.mercadolibre.com.mx/pagina/vinileseimprimibles",
+      "title": "VinileSe Imprimibles storefront",
+      "supplier": "Mercado Libre"
+    },
+    "mlvinyl": {
+      "url": "https://listado.mercadolibre.com.mx/rollo-vinil-imprimible",
+      "title": "Printable vinyl rolls",
+      "supplier": "Mercado Libre"
+    },
+    "mlcoro": {
+      "url": "https://listado.mercadolibre.com.mx/hoja-de-coroplast-transparente",
+      "title": "Corrugated plastic",
+      "supplier": "Mercado Libre"
+    },
+    "mlacrylic": {
+      "url": "https://listado.mercadolibre.com.mx/laminas-acrilico-transparente-3mm",
+      "title": "Clear acrylic sheets",
+      "supplier": "Mercado Libre"
+    },
+    "mlmagnet": {
+      "url": "https://listado.mercadolibre.com.mx/rollo-iman-con-adhesivo",
+      "title": "Flexible magnet materials",
+      "supplier": "Mercado Libre"
+    },
+    "mlkoozie": {
+      "url": "https://listado.mercadolibre.com.mx/portalatas-koozie",
+      "title": "Can sleeves",
+      "supplier": "Mercado Libre"
+    },
+    "mlbags": {
+      "url": "https://listado.mercadolibre.com.mx/bolsas-de-celofan-100-piezas",
+      "title": "Clear packaging bags",
+      "supplier": "Mercado Libre"
+    },
+    "mlcard": {
+      "url": "https://listado.mercadolibre.com.mx/cartulinas",
+      "title": "Specialty card and craft sheets",
+      "supplier": "Mercado Libre"
+    },
+    "mlsnap": {
+      "url": "https://www.mercadolibre.com.mx/tienda/snapmex",
+      "title": "SnapMex storefront",
+      "supplier": "Mercado Libre"
+    },
+    "mlmouse": {
+      "url": "https://listado.mercadolibre.com.mx/mouse-pads-para-sublimar",
+      "title": "Mouse pad blanks",
+      "supplier": "Mercado Libre"
+    },
+    "mlsublimarts": {
+      "url": "https://tienda.mercadolibre.com.mx/sublimarts",
+      "title": "Sublimarts storefront",
+      "supplier": "Mercado Libre"
+    },
+    "odcopyletter": {
+      "url": "https://www.officedepot.com/a/products/244491/Office-Depot-Brand-Multi-Use-Printer/",
+      "title": "Office Depot multi-use letter",
+      "supplier": "Office Depot"
+    },
+    "odcopyledger": {
+      "url": "https://www.officedepot.com/a/products/974032/Office-Depot-Brand-Multi-Use-Printer/",
+      "title": "Office Depot multi-use ledger",
+      "supplier": "Office Depot"
+    },
+    "odphoto394860": {
+      "url": "https://www.officedepot.com/a/products/831394860/Office-Depot-Brand-Premium-Plus-Photo/",
+      "title": "Premium Plus glossy photo paper",
+      "supplier": "Office Depot"
+    },
+    "odlabel916437": {
+      "url": "https://www.officedepot.com/a/products/916437/Avery-Permanent-Full-Sheet-Labels-5165/",
+      "title": "Avery 5165 laser label sheets",
+      "supplier": "Office Depot"
+    },
+    "odround720519": {
+      "url": "https://www.officedepot.com/a/products/720519/Avery-Easy-Peel-TrueBlock-Print-To/",
+      "title": "Avery 22807 round labels",
+      "supplier": "Office Depot"
+    },
+    "odenvelope478098": {
+      "url": "https://www.officedepot.com/a/products/415478098/Office-Depot-Brand-Invitation-Envelopes-A2/",
+      "title": "A2 invitation envelopes",
+      "supplier": "Office Depot"
+    },
+    "odcomb535224": {
+      "url": "https://www.officedepot.com/a/products/535224/Office-Depot-Brand-14-Binding-Combs/",
+      "title": "Binding combs",
+      "supplier": "Office Depot"
+    },
+    "odcover979017": {
+      "url": "https://www.officedepot.com/a/products/979017/C-Line-Clear-Report-Covers-8/",
+      "title": "Clear report covers",
+      "supplier": "Office Depot"
+    },
+    "odtape917243": {
+      "url": "https://www.officedepot.com/a/products/917243/Scotch-665-Permanent-Double-Sided-Tape/",
+      "title": "Scotch double-sided tape",
+      "supplier": "Office Depot"
+    },
+    "mlslip-direct": {
+      "url": "https://articulo.mercadolibre.com.mx/MLM-3106394002-50-pares-pantuflas-blanca-boda-hotel-spa-para-personalizar-_JM",
+      "title": "50 pairs white event slippers",
+      "supplier": "Mercado Libre"
+    },
+    "odncr1497214": {
+      "url": "https://www.officedepot.com/a/products/1497214/Domtar-Continuous-Form-Paper-2-Part/",
+      "title": "Domtar continuous carbonless forms",
+      "supplier": "Office Depot"
+    },
+    "mlcolorlight": {
+      "url": "https://www.mercadolibre.com.mx/papel-para-sublimacion-sublimar-a4-colormake-100-hoja-light-color-blanco/p/MLM23557867",
+      "title": "Color Make Light A4",
+      "supplier": "Mercado Libre"
+    }
+  },
+  "records": [
+    {
+      "source": "odcopyletter",
+      "listing_key": "OD:244491",
+      "external_id": "244491",
+      "model": "OD-multiuse-20",
+      "name": "Office Depot · Multi-use paper 20 lb",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Office Depot",
+        "material": "Paper",
+        "weight": "20 lb",
+        "color": "White"
+      },
+      "group": "Letter · White",
+      "attrs": {
+        "width": 8.5,
+        "height": 11,
+        "measurement_unit": "in",
+        "dimensions": "8.5 × 11 in",
+        "color": "White"
+      },
+      "qty": 500,
+      "price": 15.99,
+      "pack": "Ream of 500 sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "listing",
+      "note": null
+    },
+    {
+      "source": "odcopyledger",
+      "listing_key": "OD:974032",
+      "external_id": "974032",
+      "model": "OD-multiuse-20",
+      "name": "Office Depot · Multi-use paper 20 lb",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Office Depot",
+        "material": "Paper",
+        "weight": "20 lb",
+        "color": "White"
+      },
+      "group": "Ledger · White",
+      "attrs": {
+        "width": 11,
+        "height": 17,
+        "measurement_unit": "in",
+        "dimensions": "11 × 17 in",
+        "color": "White"
+      },
+      "qty": 500,
+      "price": 24.79,
+      "pack": "Ream of 500 sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "listing",
+      "note": null
+    },
+    {
+      "source": "odwhite",
+      "listing_key": "OD:6080543",
+      "external_id": "6080543",
+      "model": "OD-card-65",
+      "name": "Office Depot · White cardstock 65 lb",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Office Depot",
+        "material": "Paper",
+        "weight": "65 lb",
+        "color": "White"
+      },
+      "group": "Letter · White",
+      "attrs": {
+        "width": 8.5,
+        "height": 11,
+        "measurement_unit": "in",
+        "dimensions": "8.5 × 11 in",
+        "color": "White"
+      },
+      "qty": 125,
+      "price": 11.99,
+      "pack": "Ream of 125 sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odcard",
+      "listing_key": "OD:348243",
+      "external_id": "348243",
+      "model": "Exact-vellum-67",
+      "name": "Exact · Vellum Bristol 67 lb",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Exact",
+        "material": "Paper",
+        "weight": "67 lb",
+        "finish": "Vellum Bristol"
+      },
+      "group": "Letter · White",
+      "attrs": {
+        "width": 8.5,
+        "height": 11,
+        "measurement_unit": "in",
+        "dimensions": "8.5 × 11 in",
+        "color": "White"
+      },
+      "qty": 250,
+      "price": 25.19,
+      "pack": "Pack of 250 sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odcard",
+      "listing_key": "OD:458621",
+      "external_id": "458621",
+      "model": "Neenah-premium-65",
+      "name": "Neenah · Premium cardstock 65 lb",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Neenah",
+        "material": "Paper",
+        "weight": "65 lb"
+      },
+      "group": "Letter · Bright White",
+      "attrs": {
+        "width": 8.5,
+        "height": 11,
+        "measurement_unit": "in",
+        "dimensions": "8.5 × 11 in",
+        "color": "Bright White"
+      },
+      "qty": 250,
+      "price": 32.69,
+      "pack": "Pack of 250 sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odledger",
+      "listing_key": "OD:694952",
+      "external_id": "694952",
+      "model": "Neenah-premium-65",
+      "name": "Neenah · Premium cardstock 65 lb",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Neenah",
+        "material": "Paper",
+        "weight": "65 lb"
+      },
+      "group": "Ledger · Bright White",
+      "attrs": {
+        "width": 11,
+        "height": 17,
+        "measurement_unit": "in",
+        "dimensions": "11 × 17 in",
+        "color": "Bright White"
+      },
+      "qty": 250,
+      "price": 50.59,
+      "pack": "Ream of 250 sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odledger",
+      "listing_key": "OD:6616110",
+      "external_id": "6616110",
+      "model": "Astrobrights-65",
+      "name": "Astrobrights · Color cardstock 65 lb",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Astrobrights",
+        "material": "Paper",
+        "weight": "65 lb"
+      },
+      "group": "Letter · Lift-Off Lemon",
+      "attrs": {
+        "width": 8.5,
+        "height": 11,
+        "measurement_unit": "in",
+        "dimensions": "8.5 × 11 in",
+        "color": "Lift-Off Lemon"
+      },
+      "qty": 250,
+      "price": 23.59,
+      "pack": "Pack of 250 sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odphoto394860",
+      "listing_key": "OD:394860",
+      "external_id": "394860",
+      "model": "OD-photo-premium-plus",
+      "name": "Office Depot · Premium Plus glossy photo paper",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Office Depot",
+        "material": "Paper",
+        "weight": null,
+        "finish": "Glossy",
+        "color": "White"
+      },
+      "group": "Letter · Glossy White",
+      "attrs": {
+        "width": 8.5,
+        "height": 11,
+        "measurement_unit": "in",
+        "dimensions": "8.5 × 11 in",
+        "color": "White",
+        "finish": "Glossy"
+      },
+      "qty": 50,
+      "price": 36.99,
+      "pack": "Pack of 50 sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "listing",
+      "note": null
+    },
+    {
+      "source": "odphoto",
+      "listing_key": "OD:612694",
+      "external_id": "612694",
+      "model": "Epson-premium-gloss",
+      "name": "Epson · Premium glossy photo paper",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Epson",
+        "material": "Paper",
+        "weight": null,
+        "finish": "Glossy"
+      },
+      "group": "Letter · Glossy",
+      "attrs": {
+        "width": 8.5,
+        "height": 11,
+        "measurement_unit": "in",
+        "dimensions": "8.5 × 11 in",
+        "finish": "Glossy"
+      },
+      "qty": 50,
+      "price": 44.09,
+      "pack": "Pack of 50 sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odphoto",
+      "listing_key": "OD:706835",
+      "external_id": "706835",
+      "model": "Epson-ultra-gloss-79",
+      "name": "Epson · Ultra Premium glossy photo paper 79 lb",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Epson",
+        "material": "Paper",
+        "weight": "79 lb",
+        "finish": "Glossy"
+      },
+      "group": "Letter · Glossy",
+      "attrs": {
+        "width": 8.5,
+        "height": 11,
+        "measurement_unit": "in",
+        "dimensions": "8.5 × 11 in",
+        "finish": "Glossy"
+      },
+      "qty": 50,
+      "price": 63.49,
+      "pack": "Pack of 50 sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odlabel916437",
+      "listing_key": "OD:916437",
+      "external_id": "916437",
+      "model": "Avery-5165",
+      "name": "Avery · 5165 permanent full-sheet labels",
+      "category": "Print media",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Avery",
+        "model": "5165",
+        "material": "Paper",
+        "finish": "Matte",
+        "color": "White",
+        "type": "Permanent laser-printable adhesive label"
+      },
+      "group": "Letter · White Matte",
+      "attrs": {
+        "width": 8.5,
+        "height": 11,
+        "measurement_unit": "in",
+        "dimensions": "8.5 × 11 in",
+        "color": "White",
+        "finish": "Matte"
+      },
+      "qty": 100,
+      "price": 55.99,
+      "pack": "Box of 100 full sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "listing",
+      "note": null
+    },
+    {
+      "source": "odround720519",
+      "listing_key": "OD:720519",
+      "external_id": "720519",
+      "model": "Avery-22807",
+      "name": "Avery · 22807 round printable labels",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Avery",
+        "model": "22807",
+        "shape": "Round",
+        "finish": "Glossy",
+        "color": "White"
+      },
+      "group": "2 in diameter · White",
+      "attrs": {
+        "dimensions": "2 in diameter",
+        "color": "White"
+      },
+      "qty": 120,
+      "price": 24.99,
+      "pack": "Pack of 120 labels",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "listing",
+      "note": "Regular price shown; promotional date had expired. Count denotes labels, not carrier sheets."
+    },
+    {
+      "source": "odlam",
+      "listing_key": "OD:1451854",
+      "external_id": "1451854",
+      "model": "Scotch-thermal",
+      "name": "Scotch · Thermal laminating pouches",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Scotch",
+        "type": "Thermal",
+        "color": "Clear"
+      },
+      "group": "8.9 × 11.4 in · 3 mil",
+      "attrs": {
+        "width": 8.9,
+        "height": 11.4,
+        "measurement_unit": "in",
+        "dimensions": "8.9 × 11.4 in",
+        "thickness": "3 mil",
+        "color": "Clear"
+      },
+      "qty": 200,
+      "price": 36.39,
+      "pack": "Pack of 200 pouches/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odlam",
+      "listing_key": "OD:999662",
+      "external_id": "999662",
+      "model": "Scotch-thermal",
+      "name": "Scotch · Thermal laminating pouches",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Scotch",
+        "type": "Thermal",
+        "color": "Clear"
+      },
+      "group": "8.9 × 11.4 in · 5 mil",
+      "attrs": {
+        "width": 8.9,
+        "height": 11.4,
+        "measurement_unit": "in",
+        "dimensions": "8.9 × 11.4 in",
+        "thickness": "5 mil",
+        "color": "Clear"
+      },
+      "qty": 100,
+      "price": 34.39,
+      "pack": "Pack of 100 pouches/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odlam",
+      "listing_key": "OD:712397",
+      "external_id": "712397",
+      "model": "Scotch-thermal",
+      "name": "Scotch · Thermal laminating pouches",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Scotch",
+        "type": "Thermal",
+        "color": "Clear"
+      },
+      "group": "11.4 × 17.4 in · 3 mil",
+      "attrs": {
+        "width": 11.4,
+        "height": 17.4,
+        "measurement_unit": "in",
+        "dimensions": "11.4 × 17.4 in",
+        "thickness": "3 mil",
+        "color": "Clear"
+      },
+      "qty": 25,
+      "price": 30.79,
+      "pack": "Pack of 25 pouches/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odlam",
+      "listing_key": "OD:712694",
+      "external_id": "712694",
+      "model": "Scotch-thermal",
+      "name": "Scotch · Thermal laminating pouches",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Scotch",
+        "type": "Thermal",
+        "color": "Clear"
+      },
+      "group": "2.32 × 3.7 in · 3 mil",
+      "attrs": {
+        "width": 2.32,
+        "height": 3.7,
+        "measurement_unit": "in",
+        "dimensions": "2.32 × 3.7 in",
+        "thickness": "3 mil",
+        "color": "Clear"
+      },
+      "qty": 100,
+      "price": 21.29,
+      "pack": "Pack of 100 pouches/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odlam",
+      "listing_key": "OD:801826",
+      "external_id": "801826",
+      "model": "Scotch-thermal",
+      "name": "Scotch · Thermal laminating pouches",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Scotch",
+        "type": "Thermal",
+        "color": "Clear"
+      },
+      "group": "8.9 × 11.4 in · 3 mil",
+      "attrs": {
+        "width": 8.9,
+        "height": 11.4,
+        "measurement_unit": "in",
+        "dimensions": "8.9 × 11.4 in",
+        "thickness": "3 mil",
+        "color": "Clear"
+      },
+      "qty": 100,
+      "price": 28.69,
+      "pack": "Pack of 100 pouches/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odlam",
+      "listing_key": "OD:1451845",
+      "external_id": "1451845",
+      "model": "Scotch-thermal",
+      "name": "Scotch · Thermal laminating pouches",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Scotch",
+        "type": "Thermal",
+        "color": "Clear"
+      },
+      "group": "8.9 × 14.4 in · 3 mil",
+      "attrs": {
+        "width": 8.9,
+        "height": 14.4,
+        "measurement_unit": "in",
+        "dimensions": "8.9 × 14.4 in",
+        "thickness": "3 mil",
+        "color": "Clear"
+      },
+      "qty": 20,
+      "price": 14.29,
+      "pack": "Pack of 20 pouches/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odlam",
+      "listing_key": "OD:4093456",
+      "external_id": "4093456",
+      "model": "OD-thermal",
+      "name": "Office Depot · Thermal laminating pouches",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Office Depot",
+        "type": "Thermal",
+        "color": "Clear"
+      },
+      "group": "9 × 11.5 in · Thickness not confirmed",
+      "attrs": {
+        "width": 9,
+        "height": 11.5,
+        "measurement_unit": "in",
+        "dimensions": "9 × 11.5 in",
+        "color": "Clear"
+      },
+      "qty": 200,
+      "price": 31.99,
+      "pack": "Pack of 200 pouches/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odlam",
+      "listing_key": "OD:6749700",
+      "external_id": "6749700",
+      "model": "OD-thermal",
+      "name": "Office Depot · Thermal laminating pouches",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Office Depot",
+        "type": "Thermal",
+        "color": "Clear"
+      },
+      "group": "9 × 11.5 in · Thickness not confirmed",
+      "attrs": {
+        "width": 9,
+        "height": 11.5,
+        "measurement_unit": "in",
+        "dimensions": "9 × 11.5 in",
+        "color": "Clear"
+      },
+      "qty": 100,
+      "price": 23.99,
+      "pack": "Pack of 100 pouches/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odlam",
+      "listing_key": "OD:771803",
+      "external_id": "771803",
+      "model": "Fellowes-thermal",
+      "name": "Fellowes · Thermal laminating pouches",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Fellowes",
+        "type": "Thermal",
+        "color": "Clear"
+      },
+      "group": "9 × 11.5 in · 5 mil",
+      "attrs": {
+        "width": 9,
+        "height": 11.5,
+        "measurement_unit": "in",
+        "dimensions": "9 × 11.5 in",
+        "thickness": "5 mil",
+        "color": "Clear"
+      },
+      "qty": 200,
+      "price": 59.99,
+      "pack": "Pack of 200 pouches/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odlam",
+      "listing_key": "OD:467142",
+      "external_id": "467142",
+      "model": "Avery-selfseal",
+      "name": "Avery · Self-adhesive laminating sheets",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Avery",
+        "type": "Self-adhesive",
+        "color": "Clear"
+      },
+      "group": "9 × 12 in · Thickness not confirmed",
+      "attrs": {
+        "width": 9,
+        "height": 12,
+        "measurement_unit": "in",
+        "dimensions": "9 × 12 in",
+        "color": "Clear"
+      },
+      "qty": 10,
+      "price": 9.99,
+      "pack": "Pack of 10 pouches/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odlam",
+      "listing_key": "OD:365475",
+      "external_id": "365475",
+      "model": "Avery-selfseal",
+      "name": "Avery · Self-adhesive laminating sheets",
+      "category": "Print media",
+      "unit": "piece",
+      "spec": {
+        "brand": "Avery",
+        "type": "Self-adhesive",
+        "color": "Clear"
+      },
+      "group": "9 × 12 in · Thickness not confirmed",
+      "attrs": {
+        "width": 9,
+        "height": 12,
+        "measurement_unit": "in",
+        "dimensions": "9 × 12 in",
+        "color": "Clear"
+      },
+      "qty": 50,
+      "price": 23.99,
+      "pack": "Pack of 50 pouches/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odfoam",
+      "listing_key": "OD:334961",
+      "external_id": "334961",
+      "model": "OD-foam-board",
+      "name": "Office Depot · Foam board",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Office Depot",
+        "material": "Foam board"
+      },
+      "group": "40 × 60 in · White",
+      "attrs": {
+        "width": 40,
+        "height": 60,
+        "measurement_unit": "in",
+        "dimensions": "40 × 60 in",
+        "color": "White"
+      },
+      "qty": 1,
+      "price": 23.99,
+      "pack": "Single board",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odfoam",
+      "listing_key": "OD:804822",
+      "external_id": "804822",
+      "model": "OD-foam-board",
+      "name": "Office Depot · Foam board",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Office Depot",
+        "material": "Foam board"
+      },
+      "group": "20 × 30 in · White",
+      "attrs": {
+        "width": 20,
+        "height": 30,
+        "measurement_unit": "in",
+        "dimensions": "20 × 30 in",
+        "color": "White"
+      },
+      "qty": 1,
+      "price": 9.49,
+      "pack": "Single board",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odfoam",
+      "listing_key": "OD:460851",
+      "external_id": "460851",
+      "model": "OD-foam-board",
+      "name": "Office Depot · Foam board",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Office Depot",
+        "material": "Foam board"
+      },
+      "group": "20 × 30 in · Black",
+      "attrs": {
+        "width": 20,
+        "height": 30,
+        "measurement_unit": "in",
+        "dimensions": "20 × 30 in",
+        "color": "Black"
+      },
+      "qty": 2,
+      "price": 16.99,
+      "pack": "Pack of 2 boards",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odfoam",
+      "listing_key": "OD:454157",
+      "external_id": "454157",
+      "model": "OD-foam-board",
+      "name": "Office Depot · Foam board",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Office Depot",
+        "material": "Foam board"
+      },
+      "group": "20 × 30 in · White",
+      "attrs": {
+        "width": 20,
+        "height": 30,
+        "measurement_unit": "in",
+        "dimensions": "20 × 30 in",
+        "color": "White"
+      },
+      "qty": 3,
+      "price": 32.99,
+      "pack": "Pack of 3 boards",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odfoam",
+      "listing_key": "OD:620476",
+      "external_id": "620476",
+      "model": "OD-selfadhesive-foam",
+      "name": "Office Depot · Self-adhesive foam board",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Office Depot",
+        "material": "Foam board",
+        "type": "Self-adhesive"
+      },
+      "group": "20 × 30 in · White",
+      "attrs": {
+        "width": 20,
+        "height": 30,
+        "measurement_unit": "in",
+        "dimensions": "20 × 30 in",
+        "color": "White"
+      },
+      "qty": 2,
+      "price": 25.99,
+      "pack": "Pack of 2 boards",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odfoam",
+      "listing_key": "OD:753064",
+      "external_id": "753064",
+      "model": "Royal-foam",
+      "name": "Royal Brites · Foam board",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Royal Brites",
+        "material": "Foam board"
+      },
+      "group": "30 × 40 in · White",
+      "attrs": {
+        "width": 30,
+        "height": 40,
+        "measurement_unit": "in",
+        "dimensions": "30 × 40 in",
+        "color": "White"
+      },
+      "qty": 1,
+      "price": 20.99,
+      "pack": "Single board",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odenvelope478098",
+      "listing_key": "OD:478098",
+      "external_id": "478098",
+      "model": "OD-invite-clean-seal",
+      "name": "Office Depot · Peel-and-seal invitation envelopes",
+      "category": "Packaging",
+      "unit": "piece",
+      "spec": {
+        "brand": "Office Depot",
+        "material": "Paper",
+        "weight": "24 lb",
+        "closure": "Peel and seal"
+      },
+      "group": "A2 · White",
+      "attrs": {
+        "width": 4.375,
+        "height": 5.75,
+        "measurement_unit": "in",
+        "dimensions": "4.375 × 5.75 in",
+        "color": "White"
+      },
+      "qty": 100,
+      "price": 17.09,
+      "pack": "Box of 100 envelopes",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "listing",
+      "note": null
+    },
+    {
+      "source": "odcomb535224",
+      "listing_key": "OD:535224",
+      "external_id": "535224",
+      "model": "OD-binding-comb",
+      "name": "Office Depot · 19-ring plastic binding combs",
+      "category": "Consumables",
+      "unit": "piece",
+      "spec": {
+        "brand": "Office Depot",
+        "material": "Plastic",
+        "type": "19-ring binding comb"
+      },
+      "group": "1/4 in · Black · 20-sheet capacity",
+      "attrs": {
+        "dimensions": "1/4 in",
+        "color": "Black",
+        "capacity": "20 sheets"
+      },
+      "qty": 100,
+      "price": 16.99,
+      "pack": "Pack of 100 combs",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "listing",
+      "note": null
+    },
+    {
+      "source": "odcover979017",
+      "listing_key": "OD:979017",
+      "external_id": "979017",
+      "model": "CLine-vinyl-covers",
+      "name": "C-Line · Clear vinyl report covers",
+      "category": "Consumables",
+      "unit": "piece",
+      "spec": {
+        "brand": "C-Line",
+        "material": "Vinyl",
+        "color": "Clear"
+      },
+      "group": "Letter",
+      "attrs": {
+        "width": 8.5,
+        "height": 11,
+        "measurement_unit": "in",
+        "dimensions": "8.5 × 11 in",
+        "capacity": "20 sheets",
+        "color": "Clear"
+      },
+      "qty": 100,
+      "price": 42.49,
+      "pack": "Box of 100 covers",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "listing",
+      "note": null
+    },
+    {
+      "source": "odtape917243",
+      "listing_key": "OD:917243",
+      "external_id": "917243",
+      "model": "Scotch-double-tape",
+      "name": "Scotch · Permanent double-sided tape",
+      "category": "Consumables",
+      "unit": "ft",
+      "spec": {
+        "brand": "Scotch",
+        "type": "Double-sided adhesive"
+      },
+      "group": "1/2 in wide · 900 in per roll",
+      "attrs": {
+        "width": 0.5,
+        "length": 900,
+        "measurement_unit": "in"
+      },
+      "qty": 150,
+      "price": 16.99,
+      "pack": "2 rolls × 75 ft",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "listing",
+      "note": null
+    },
+    {
+      "source": "odshipping",
+      "listing_key": "OD:391362",
+      "external_id": "391362",
+      "model": "Scotch-shipping-tape",
+      "name": "Scotch · Heavy-duty shipping tape",
+      "category": "Packaging",
+      "unit": "ft",
+      "spec": {
+        "brand": "Scotch",
+        "type": "Shipping tape"
+      },
+      "group": "1.88 in wide · 54.6 yd per roll",
+      "attrs": {
+        "width": 1.88,
+        "width_unit": "in",
+        "length": 54.6,
+        "length_unit": "yd"
+      },
+      "qty": 5896.8,
+      "price": 139.59,
+      "pack": "Case of 36 rolls × 163.8 ft",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "odmailers",
+      "listing_key": "OD:450892",
+      "external_id": "450892",
+      "model": "OD-bubble-mailer",
+      "name": "Office Depot · Self-sealing bubble mailers",
+      "category": "Packaging",
+      "unit": "piece",
+      "spec": {
+        "brand": "Office Depot",
+        "closure": "Self-sealing",
+        "type": "Bubble mailer"
+      },
+      "group": "Size 0 · 6 × 9 in",
+      "attrs": {
+        "width": 6,
+        "height": 9,
+        "measurement_unit": "in",
+        "dimensions": "6 × 9 in"
+      },
+      "qty": 25,
+      "price": null,
+      "pack": "Pack of 25 mailers",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": "No pack price visible in retrieved evidence; specification retained."
+    },
+    {
+      "source": "odtransfers",
+      "listing_key": "OD:404215",
+      "external_id": "404215",
+      "model": "Avery-3302",
+      "name": "Avery · 3302 stretchable iron-on transfers",
+      "category": "Print media",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Avery",
+        "model": "3302",
+        "type": "Stretchable iron-on transfer"
+      },
+      "group": "Stretchable",
+      "attrs": {
+        "type": "Stretchable"
+      },
+      "qty": 5,
+      "price": 26.99,
+      "pack": "Pack of 5 sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mltumblers",
+      "listing_key": "ML:bestdiy-20oz-12",
+      "external_id": null,
+      "model": "BESTDIY-straight-20",
+      "name": "BESTDIY · Straight sublimation tumbler",
+      "category": "Drinkware",
+      "unit": "piece",
+      "spec": {
+        "brand": "BESTDIY",
+        "capacity": "20 oz",
+        "shape": "Straight",
+        "type": "Sublimation blank"
+      },
+      "group": "20 oz · White · lid and straw",
+      "attrs": {
+        "color": "White",
+        "capacity": "20 oz",
+        "shape": "Straight",
+        "lid": "Included",
+        "straw": "Included"
+      },
+      "qty": 12,
+      "price": 1275,
+      "pack": "Pack of 12 tumblers",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mltumblers2",
+      "listing_key": "ML:haimo-20oz-12",
+      "external_id": null,
+      "model": "HAIMO-tumbler-20",
+      "name": "HAIMO · Sublimation tumbler",
+      "category": "Drinkware",
+      "unit": "piece",
+      "spec": {
+        "brand": "HAIMO",
+        "capacity": "20 oz / 600 mL",
+        "type": "Sublimation blank"
+      },
+      "group": "White · 20 oz",
+      "attrs": {
+        "color": "White",
+        "capacity": "20 oz / 600 mL"
+      },
+      "qty": 12,
+      "price": 1057,
+      "pack": "Pack of 12 tumblers",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlmugs",
+      "listing_key": "ML:colormake-11oz-36",
+      "external_id": null,
+      "model": "CM-ceramic-mug-11",
+      "name": "Color Make · Ceramic sublimation mug",
+      "category": "Drinkware",
+      "unit": "piece",
+      "spec": {
+        "brand": "Color Make",
+        "material": "Ceramic",
+        "capacity": "11 oz",
+        "type": "Sublimation blank"
+      },
+      "group": "11 oz · White · AAA",
+      "attrs": {
+        "capacity": "11 oz",
+        "color": "White",
+        "grade": "AAA"
+      },
+      "qty": 36,
+      "price": 1399,
+      "pack": "Carton of 36 mugs",
+      "currency": "MXN",
+      "seller": "Papira",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlmugs",
+      "listing_key": "ML:maiam-11oz-36",
+      "external_id": null,
+      "model": "MAIAM-mug-11",
+      "name": "MAIAM · White sublimation mug",
+      "category": "Drinkware",
+      "unit": "piece",
+      "spec": {
+        "brand": "MAIAM",
+        "capacity": "11 oz",
+        "type": "Sublimation blank"
+      },
+      "group": "11 oz · White",
+      "attrs": {
+        "capacity": "11 oz",
+        "color": "White"
+      },
+      "qty": 36,
+      "price": 998,
+      "pack": "Carton of 36 mugs",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlmugs2",
+      "listing_key": "ML:generic-glossy-11-36",
+      "external_id": null,
+      "model": "Generic-glossy-mug-11",
+      "name": "White glossy sublimation mug · supplier match pending",
+      "category": "Drinkware",
+      "unit": "piece",
+      "spec": {
+        "capacity": "11 oz",
+        "finish": "Glossy",
+        "type": "Sublimation blank"
+      },
+      "group": "11 oz · White Glossy",
+      "attrs": {
+        "capacity": "11 oz",
+        "color": "White",
+        "finish": "Glossy"
+      },
+      "qty": 36,
+      "price": 999,
+      "pack": "Carton of 36 mugs",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlmugs2",
+      "listing_key": "ML:generic-glossy-11-48",
+      "external_id": null,
+      "model": "Generic-glossy-mug-11",
+      "name": "White glossy sublimation mug · supplier match pending",
+      "category": "Drinkware",
+      "unit": "piece",
+      "spec": {
+        "capacity": "11 oz",
+        "finish": "Glossy",
+        "type": "Sublimation blank"
+      },
+      "group": "11 oz · White Glossy",
+      "attrs": {
+        "capacity": "11 oz",
+        "color": "White",
+        "finish": "Glossy"
+      },
+      "qty": 48,
+      "price": 1299,
+      "pack": "Carton of 48 mugs",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "Separate public listing; exact brand and physical equivalence must be verified."
+    },
+    {
+      "source": "mlmugs",
+      "listing_key": "ML:papira-conical-11-36",
+      "external_id": null,
+      "model": "Conical-mug-11",
+      "name": "Conical sublimation mug",
+      "category": "Drinkware",
+      "unit": "piece",
+      "spec": {
+        "shape": "Conical",
+        "capacity": "11 oz",
+        "type": "Sublimation blank"
+      },
+      "group": "11 oz · White",
+      "attrs": {
+        "capacity": "11 oz",
+        "color": "White"
+      },
+      "qty": 36,
+      "price": 1799,
+      "pack": "Carton of 36 mugs",
+      "currency": "MXN",
+      "seller": "Papira",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlsublimarts",
+      "listing_key": "ML:sublimarts-11-ab-36",
+      "external_id": null,
+      "model": "SUBLIMARTS-mug-11",
+      "name": "Sublimarts · Sublimation mug 11 oz",
+      "category": "Drinkware",
+      "unit": "piece",
+      "spec": {
+        "brand": "Sublimarts",
+        "capacity": "11 oz",
+        "type": "Sublimation blank"
+      },
+      "group": "11 oz · White · AB",
+      "attrs": {
+        "capacity": "11 oz",
+        "color": "White",
+        "grade": "AB"
+      },
+      "qty": 36,
+      "price": 1099,
+      "pack": "Carton of 36 mugs",
+      "currency": "MXN",
+      "seller": "Sublimarts",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlsublimarts",
+      "listing_key": "ML:sublimarts-magic-12-6",
+      "external_id": null,
+      "model": "SUBLIMARTS-magic-latte",
+      "name": "Sublimarts · Magic latte sublimation mug",
+      "category": "Drinkware",
+      "unit": "piece",
+      "spec": {
+        "brand": "Sublimarts",
+        "capacity": "12 oz",
+        "type": "Magic sublimation mug"
+      },
+      "group": "12 oz · Black",
+      "attrs": {
+        "capacity": "12 oz",
+        "color": "Black"
+      },
+      "qty": 6,
+      "price": 386.1,
+      "pack": "Pack of 6 mugs",
+      "currency": "MXN",
+      "seller": "Sublimarts",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlsublimarts",
+      "listing_key": "ML:sublimarts-30oz-3",
+      "external_id": null,
+      "model": "SUBLIMARTS-tumbler-30",
+      "name": "Sublimarts · Promotional sublimation tumbler",
+      "category": "Drinkware",
+      "unit": "piece",
+      "spec": {
+        "brand": "Sublimarts",
+        "capacity": "30 oz",
+        "type": "Sublimation blank"
+      },
+      "group": "30 oz · White",
+      "attrs": {
+        "capacity": "30 oz",
+        "color": "White"
+      },
+      "qty": 3,
+      "price": 757.46,
+      "pack": "Pack of 3 tumblers",
+      "currency": "MXN",
+      "seller": "Sublimarts",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlslip-direct",
+      "listing_key": "ML:MLM-3106394002",
+      "external_id": "MLM-3106394002",
+      "model": "Generic-hotel-slipper",
+      "name": "White hotel and event slippers",
+      "category": "Event supplies",
+      "unit": "pair",
+      "spec": {
+        "type": "Blank slippers"
+      },
+      "group": "White · Size not confirmed",
+      "attrs": {
+        "color": "White"
+      },
+      "qty": 50,
+      "price": 976.51,
+      "pack": "Pack of 50 pairs",
+      "currency": "MXN",
+      "seller": null,
+      "tax": true,
+      "detail": "listing",
+      "note": null
+    },
+    {
+      "source": "mlslip",
+      "listing_key": "ML:casabonita-50",
+      "external_id": null,
+      "model": "CasaBonita-slipper",
+      "name": "Casa Bonita · Unprinted slippers",
+      "category": "Event supplies",
+      "unit": "pair",
+      "spec": {
+        "brand": "Casa Bonita",
+        "type": "Unprinted slippers"
+      },
+      "group": "White · Size not confirmed",
+      "attrs": {
+        "color": "White"
+      },
+      "qty": 50,
+      "price": 2293,
+      "pack": "Pack of 50 pairs",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlslip",
+      "listing_key": "ML:vavichica-50",
+      "external_id": null,
+      "model": "VaviChica-slipper",
+      "name": "Vavichica · Event slippers",
+      "category": "Event supplies",
+      "unit": "pair",
+      "spec": {
+        "brand": "Vavichica",
+        "type": "Unpersonalized event slippers"
+      },
+      "group": "Configuration not confirmed",
+      "attrs": {},
+      "qty": 50,
+      "price": 1678,
+      "pack": "Pack of 50 pairs",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlslip",
+      "listing_key": "ML:carnavallia-black-10",
+      "external_id": null,
+      "model": "Carnavallia-slipper",
+      "name": "Carnavallia · Plain soft event slippers",
+      "category": "Event supplies",
+      "unit": "pair",
+      "spec": {
+        "brand": "Grupo Carnavallia",
+        "type": "Plain slippers"
+      },
+      "group": "Black",
+      "attrs": {
+        "color": "Black"
+      },
+      "qty": 10,
+      "price": 169.95,
+      "pack": "Pack of 10 pairs",
+      "currency": "MXN",
+      "seller": "Carnavallia",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlslip",
+      "listing_key": "ML:towel-satin-50",
+      "external_id": null,
+      "model": "Generic-towel-satin-slipper",
+      "name": "Towel and satin event slippers",
+      "category": "Event supplies",
+      "unit": "pair",
+      "spec": {
+        "material": "Towel/satin (listing description)",
+        "type": "Unpersonalized slippers"
+      },
+      "group": "White / black options",
+      "attrs": {
+        "available_colors": [
+          "White",
+          "Black"
+        ]
+      },
+      "qty": 50,
+      "price": 1980,
+      "pack": "Pack of 50 pairs",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlslip",
+      "listing_key": "ML:towel-satin-55",
+      "external_id": null,
+      "model": "Generic-towel-satin-slipper",
+      "name": "Towel and satin event slippers",
+      "category": "Event supplies",
+      "unit": "pair",
+      "spec": {
+        "material": "Towel/satin (listing description)",
+        "type": "Unpersonalized slippers"
+      },
+      "group": "White / black options",
+      "attrs": {
+        "available_colors": [
+          "White",
+          "Black"
+        ]
+      },
+      "qty": 55,
+      "price": 2140,
+      "pack": "Pack of 55 pairs",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "Confirm exact seller and equivalence with the 50-pair listing."
+    },
+    {
+      "source": "mlcaps",
+      "listing_key": "ML:trucker-choice-12",
+      "external_id": null,
+      "model": "Generic-trucker-sublimation",
+      "name": "Trucker cap · sublimation blank",
+      "category": "Headwear",
+      "unit": "piece",
+      "spec": {
+        "type": "Trucker cap"
+      },
+      "group": "Color selection",
+      "attrs": {
+        "color_group": "Color selection"
+      },
+      "qty": 12,
+      "price": 516.5,
+      "pack": "Pack of 12 caps",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlcaps2",
+      "listing_key": "ML:white-front-trucker-10",
+      "external_id": null,
+      "model": "Generic-trucker-sublimation",
+      "name": "Trucker cap · sublimation blank",
+      "category": "Headwear",
+      "unit": "piece",
+      "spec": {
+        "type": "Trucker cap"
+      },
+      "group": "White front",
+      "attrs": {
+        "color_group": "White front"
+      },
+      "qty": 10,
+      "price": 298,
+      "pack": "Pack of 10 caps",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "Exact back color and material require confirmation."
+    },
+    {
+      "source": "mlcaps2",
+      "listing_key": "ML:caps-acrylic-10",
+      "external_id": null,
+      "model": "CAPS-acrylic",
+      "name": "CAPS · Acrylic blank cap",
+      "category": "Headwear",
+      "unit": "piece",
+      "spec": {
+        "brand": "CAPS",
+        "material": "Acrylic"
+      },
+      "group": "Color selection",
+      "attrs": {
+        "color_group": "Color selection"
+      },
+      "qty": 10,
+      "price": 379.05,
+      "pack": "Pack of 10 caps",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlcaps2",
+      "listing_key": "ML:caps-acrylic-30",
+      "external_id": null,
+      "model": "CAPS-acrylic",
+      "name": "CAPS · Acrylic blank cap",
+      "category": "Headwear",
+      "unit": "piece",
+      "spec": {
+        "brand": "CAPS",
+        "material": "Acrylic"
+      },
+      "group": "Color selection",
+      "attrs": {
+        "color_group": "Color selection"
+      },
+      "qty": 30,
+      "price": 936.7,
+      "pack": "Pack of 30 caps",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlcaps2",
+      "listing_key": "ML:caps-acrylic-150",
+      "external_id": null,
+      "model": "CAPS-acrylic",
+      "name": "CAPS · Acrylic blank cap",
+      "category": "Headwear",
+      "unit": "piece",
+      "spec": {
+        "brand": "CAPS",
+        "material": "Acrylic"
+      },
+      "group": "Color selection",
+      "attrs": {
+        "color_group": "Color selection"
+      },
+      "qty": 150,
+      "price": 4131,
+      "pack": "Pack of 150 caps",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlncr",
+      "listing_key": "ML:letter2-100",
+      "external_id": null,
+      "model": "NCR-precollated",
+      "name": "Precollated carbonless NCR paper sets",
+      "category": "Paper / NCR",
+      "unit": "set",
+      "spec": {
+        "type": "Carbonless paper set",
+        "material": "Carbonless paper"
+      },
+      "group": "Letter · 2-part",
+      "attrs": {
+        "size": "Letter",
+        "ply": 2,
+        "brand": "NCR Appleton"
+      },
+      "qty": 100,
+      "price": 195,
+      "pack": "100 complete 2-part sets",
+      "currency": "MXN",
+      "seller": "ISERRANO",
+      "tax": null,
+      "detail": "category",
+      "note": "A set is one original plus its copies; count is sets, not individual leaves. Confirm exact sheet size, color sequence and printer compatibility."
+    },
+    {
+      "source": "mlncr",
+      "listing_key": "ML:letter2-500",
+      "external_id": null,
+      "model": "NCR-precollated",
+      "name": "Precollated carbonless NCR paper sets",
+      "category": "Paper / NCR",
+      "unit": "set",
+      "spec": {
+        "type": "Carbonless paper set",
+        "material": "Carbonless paper"
+      },
+      "group": "Letter · 2-part",
+      "attrs": {
+        "size": "Letter",
+        "ply": 2,
+        "brand": "Not confirmed"
+      },
+      "qty": 500,
+      "price": 870,
+      "pack": "500 complete 2-part sets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "A set is one original plus its copies; count is sets, not individual leaves. Confirm exact sheet size, color sequence and printer compatibility."
+    },
+    {
+      "source": "mlncr",
+      "listing_key": "ML:letter2-1000",
+      "external_id": null,
+      "model": "NCR-precollated",
+      "name": "Precollated carbonless NCR paper sets",
+      "category": "Paper / NCR",
+      "unit": "set",
+      "spec": {
+        "type": "Carbonless paper set",
+        "material": "Carbonless paper"
+      },
+      "group": "Letter · 2-part",
+      "attrs": {
+        "size": "Letter",
+        "ply": 2,
+        "brand": "NCR Appleton"
+      },
+      "qty": 1000,
+      "price": 1740,
+      "pack": "1000 complete 2-part sets",
+      "currency": "MXN",
+      "seller": "ISERRANO",
+      "tax": null,
+      "detail": "category",
+      "note": "A set is one original plus its copies; count is sets, not individual leaves. Confirm exact sheet size, color sequence and printer compatibility."
+    },
+    {
+      "source": "mlncr",
+      "listing_key": "ML:oficio3-100",
+      "external_id": null,
+      "model": "NCR-precollated",
+      "name": "Precollated carbonless NCR paper sets",
+      "category": "Paper / NCR",
+      "unit": "set",
+      "spec": {
+        "type": "Carbonless paper set",
+        "material": "Carbonless paper"
+      },
+      "group": "Oficio · 3-part",
+      "attrs": {
+        "size": "Oficio",
+        "ply": 3,
+        "brand": "NCR Appleton"
+      },
+      "qty": 100,
+      "price": 375,
+      "pack": "100 complete 3-part sets",
+      "currency": "MXN",
+      "seller": "ISERRANO",
+      "tax": null,
+      "detail": "category",
+      "note": "A set is one original plus its copies; count is sets, not individual leaves. Confirm exact sheet size, color sequence and printer compatibility."
+    },
+    {
+      "source": "mlncr",
+      "listing_key": "ML:oficio3-500",
+      "external_id": null,
+      "model": "NCR-precollated",
+      "name": "Precollated carbonless NCR paper sets",
+      "category": "Paper / NCR",
+      "unit": "set",
+      "spec": {
+        "type": "Carbonless paper set",
+        "material": "Carbonless paper"
+      },
+      "group": "Oficio · 3-part",
+      "attrs": {
+        "size": "Oficio",
+        "ply": 3,
+        "brand": "NCR"
+      },
+      "qty": 500,
+      "price": 1855,
+      "pack": "500 complete 3-part sets",
+      "currency": "MXN",
+      "seller": "ISERRANO",
+      "tax": null,
+      "detail": "category",
+      "note": "A set is one original plus its copies; count is sets, not individual leaves. Confirm exact sheet size, color sequence and printer compatibility."
+    },
+    {
+      "source": "odncr1497214",
+      "listing_key": "OD:1497214",
+      "external_id": "1497214",
+      "model": "Domtar-continuous-NCR",
+      "name": "Domtar · Continuous carbonless forms",
+      "category": "Paper / NCR",
+      "unit": "set",
+      "spec": {
+        "brand": "Domtar",
+        "type": "Continuous carbonless form",
+        "material": "Carbonless paper"
+      },
+      "group": "9.5 × 11 in · 2-part · White",
+      "attrs": {
+        "width": 9.5,
+        "height": 11,
+        "measurement_unit": "in",
+        "dimensions": "9.5 × 11 in",
+        "color": "White",
+        "ply": 2
+      },
+      "qty": null,
+      "price": 129.99,
+      "pack": "Carton listed as 1,700 forms/sheets",
+      "currency": "USD",
+      "seller": "Office Depot",
+      "tax": null,
+      "detail": "listing",
+      "note": "Title says forms, specification says sheets. Purchase denominator must be verified; acquisition disabled until confirmed. Not assumed to be cut-sheet laser stock."
+    },
+    {
+      "source": "mlcolorlight",
+      "listing_key": "ML:MLM23557867",
+      "external_id": "MLM23557867",
+      "model": "CM-sublimation-light",
+      "name": "Color Make · Light sublimation paper",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Color Make",
+        "type": "Sublimation transfer paper",
+        "color": "White"
+      },
+      "group": "A4 · White",
+      "attrs": {
+        "size": "A4",
+        "color": "White"
+      },
+      "qty": 100,
+      "price": 152.1,
+      "pack": "Pack of 100 sheets",
+      "currency": "MXN",
+      "seller": "Color Make",
+      "tax": true,
+      "detail": "listing",
+      "note": null
+    },
+    {
+      "source": "mlpaper",
+      "listing_key": "ML:cm-premium-a4-100",
+      "external_id": null,
+      "model": "CM-sublimation-premium",
+      "name": "Color Make · Premium sublimation paper",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Color Make",
+        "type": "Sublimation transfer paper",
+        "color": "White"
+      },
+      "group": "A4 · White",
+      "attrs": {
+        "size": "A4",
+        "color": "White"
+      },
+      "qty": 100,
+      "price": 179,
+      "pack": "Pack of 100 sheets",
+      "currency": "MXN",
+      "seller": "Papira",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlpaper",
+      "listing_key": "ML:papira-premium-a4-100",
+      "external_id": null,
+      "model": "Papira-sublimation-premium",
+      "name": "Papira · Premium sublimation paper",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Papira",
+        "type": "Sublimation transfer paper",
+        "color": "White"
+      },
+      "group": "A4 · White",
+      "attrs": {
+        "size": "A4",
+        "color": "White"
+      },
+      "qty": 100,
+      "price": 149,
+      "pack": "Pack of 100 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mladhesive",
+      "listing_key": "ML:rosaca-a4-90-100",
+      "external_id": null,
+      "model": "Rosaca-sublimation-90",
+      "name": "Rosaca · Sublimation paper 90 g",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Rosaca",
+        "type": "Sublimation transfer paper",
+        "weight": "90 g (listing)"
+      },
+      "group": "A4",
+      "attrs": {
+        "size": "A4"
+      },
+      "qty": 100,
+      "price": 99.34,
+      "pack": "Pack of 100 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlsublimarts",
+      "listing_key": "ML:aquos-a4-1000",
+      "external_id": null,
+      "model": "Aquos-FD-100",
+      "name": "Aquos FD · Sublimation transfer paper 100 g",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Aquos",
+        "type": "Sublimation transfer paper",
+        "weight": "100 g (listing)",
+        "color": "White"
+      },
+      "group": "A4 · White",
+      "attrs": {
+        "size": "A4",
+        "color": "White"
+      },
+      "qty": 1000,
+      "price": 949,
+      "pack": "Pack of 1,000 sheets",
+      "currency": "MXN",
+      "seller": "Sublimarts",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlsublimarts",
+      "listing_key": "ML:aquos-a4-200",
+      "external_id": null,
+      "model": "Aquos-FD-100",
+      "name": "Aquos FD · Sublimation transfer paper 100 g",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Aquos",
+        "type": "Sublimation transfer paper",
+        "weight": "100 g (listing)",
+        "color": "White"
+      },
+      "group": "A4 · White",
+      "attrs": {
+        "size": "A4",
+        "color": "White"
+      },
+      "qty": 200,
+      "price": 299,
+      "pack": "Pack of 200 sheets",
+      "currency": "MXN",
+      "seller": "Sublimarts",
+      "tax": null,
+      "detail": "category",
+      "note": "Verify FD designation and equivalence with 1,000-sheet listing."
+    },
+    {
+      "source": "mlinsumos",
+      "listing_key": "ML:blueheat-a3-100",
+      "external_id": null,
+      "model": "BlueHeat-sublimation-100",
+      "name": "Blue Heat · Sublimation transfer paper 100 g",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Blue Heat",
+        "type": "Sublimation transfer paper",
+        "weight": "100 g (listing)"
+      },
+      "group": "A3 · White",
+      "attrs": {
+        "size": "A3",
+        "color": "White"
+      },
+      "qty": 100,
+      "price": 247.5,
+      "pack": "Pack of 100 sheets",
+      "currency": "MXN",
+      "seller": "Blue Heat",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mladhesive",
+      "listing_key": "ML:cm-sticky-roll-44x100",
+      "external_id": null,
+      "model": "CM-sticky-sublimation",
+      "name": "Color Make · Sticky sublimation paper roll",
+      "category": "Print media",
+      "unit": "ft",
+      "spec": {
+        "brand": "Color Make",
+        "type": "Sticky sublimation paper",
+        "weight": "90 g (listing)"
+      },
+      "group": "44 in wide · 100 m roll (width unit to confirm)",
+      "attrs": {
+        "width_label": "44 (listing; unit not stated)",
+        "length": 100,
+        "length_unit": "m"
+      },
+      "qty": 328.08399,
+      "price": 1020,
+      "pack": "Roll of 100 m",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "Cost by linear foot; width shown as 44 without explicit unit in listing title; confirm width before area costing."
+    },
+    {
+      "source": "mlinsumos",
+      "listing_key": "ML:dreamco-10mm-33m",
+      "external_id": null,
+      "model": "Dreamco-heat-tape",
+      "name": "Dreamco Supplies · Heat-resistant tape",
+      "category": "Consumables",
+      "unit": "ft",
+      "spec": {
+        "brand": "Dreamco Supplies",
+        "type": "Sublimation heat tape"
+      },
+      "group": "10 mm · Green",
+      "attrs": {
+        "width": 10,
+        "width_unit": "mm",
+        "length": 33,
+        "length_unit": "m",
+        "color": "Green"
+      },
+      "qty": 108.267717,
+      "price": 52.8,
+      "pack": "One roll × 33 m",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlinsumos",
+      "listing_key": "ML:blueheat-21cm-3x100",
+      "external_id": null,
+      "model": "BlueHeat-roll-paper",
+      "name": "Blue Heat · Sublimation paper roll",
+      "category": "Print media",
+      "unit": "sqft",
+      "spec": {
+        "brand": "Blue Heat",
+        "type": "Sublimation transfer paper",
+        "color": "White"
+      },
+      "group": "21 cm wide · 100 m per roll",
+      "attrs": {
+        "width": 21,
+        "width_unit": "cm",
+        "length": 100,
+        "length_unit": "m",
+        "color": "White"
+      },
+      "qty": 678.126356,
+      "price": 711.4,
+      "pack": "3 rolls × 21 cm × 100 m",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "Area calculated from published dimensions; conversion rounded to 6 decimals."
+    },
+    {
+      "source": "mlinsumos",
+      "listing_key": "ML:tlp-cmyk-250x4",
+      "external_id": null,
+      "model": "TLP-ink-CMYK",
+      "name": "TLP · Premium sublimation ink CMYK kit",
+      "category": "Consumables",
+      "unit": "set",
+      "spec": {
+        "brand": "TLP",
+        "type": "Sublimation ink set"
+      },
+      "group": "CMYK · 250 mL each",
+      "attrs": {
+        "capacity": "4 × 250 mL",
+        "color_group": "CMYK"
+      },
+      "qty": 1,
+      "price": 895,
+      "pack": "One 4-color kit",
+      "currency": "MXN",
+      "seller": "Subli Go",
+      "tax": null,
+      "detail": "category",
+      "note": "Kit retained as set; do not average color-specific consumption without allocation."
+    },
+    {
+      "source": "mlinsumos",
+      "listing_key": "ML:epson-t504-70",
+      "external_id": null,
+      "model": "Epson-T504-ink",
+      "name": "Epson · T504 printer ink",
+      "category": "Consumables",
+      "unit": "ml",
+      "spec": {
+        "brand": "Epson",
+        "model": "T504",
+        "type": "Printer ink"
+      },
+      "group": "Black · 70 mL",
+      "attrs": {
+        "color": "Black",
+        "capacity": "70 mL"
+      },
+      "qty": 70,
+      "price": 359,
+      "pack": "One 70 mL bottle",
+      "currency": "MXN",
+      "seller": "PSA COMPUTO",
+      "tax": null,
+      "detail": "category",
+      "note": "Not assumed to be sublimation ink."
+    },
+    {
+      "source": "mlvinylshop",
+      "listing_key": "ML:perm-61x5",
+      "external_id": null,
+      "model": "VE-permanent-adhesive",
+      "name": "Permanent adhesive vinyl",
+      "category": "Print media",
+      "unit": "sqft",
+      "spec": {
+        "type": "Permanent adhesive vinyl",
+        "finish": "Permanent"
+      },
+      "group": "61 cm × 5 m",
+      "attrs": {
+        "width": 61,
+        "width_unit": "cm",
+        "length": 5,
+        "length_unit": "m",
+        "finish": "Permanent"
+      },
+      "qty": 32.829927,
+      "price": 660,
+      "pack": "One roll · 61 cm × 5 m",
+      "currency": "MXN",
+      "seller": "VinileSe Imprimibles",
+      "tax": null,
+      "detail": "category",
+      "note": "Price per roll; cost denominator is calculated area, not linear length."
+    },
+    {
+      "source": "mlvinylshop",
+      "listing_key": "ML:gloss-30x5",
+      "external_id": null,
+      "model": "VE-glossy-adhesive",
+      "name": "Glossy permanent adhesive vinyl",
+      "category": "Print media",
+      "unit": "sqft",
+      "spec": {
+        "type": "Glossy permanent adhesive vinyl",
+        "finish": "Glossy permanent"
+      },
+      "group": "30 cm × 5 m",
+      "attrs": {
+        "width": 30,
+        "width_unit": "cm",
+        "length": 5,
+        "length_unit": "m",
+        "finish": "Glossy permanent"
+      },
+      "qty": 16.145866,
+      "price": 375,
+      "pack": "One roll · 30 cm × 5 m",
+      "currency": "MXN",
+      "seller": "VinileSe Imprimibles",
+      "tax": null,
+      "detail": "category",
+      "note": "Price per roll; cost denominator is calculated area, not linear length."
+    },
+    {
+      "source": "mlvinylshop",
+      "listing_key": "ML:transfer-61x10",
+      "external_id": null,
+      "model": "VE-transfer-paper",
+      "name": "Transfer paper roll",
+      "category": "Print media",
+      "unit": "sqft",
+      "spec": {
+        "type": "Transfer paper roll",
+        "finish": "Transfer paper"
+      },
+      "group": "61 cm × 10 m",
+      "attrs": {
+        "width": 61,
+        "width_unit": "cm",
+        "length": 10,
+        "length_unit": "m",
+        "finish": "Transfer paper",
+        "color": "Khaki"
+      },
+      "qty": 65.659854,
+      "price": 960,
+      "pack": "One roll · 61 cm × 10 m",
+      "currency": "MXN",
+      "seller": "VinileSe Imprimibles",
+      "tax": null,
+      "detail": "category",
+      "note": "Price per roll; cost denominator is calculated area, not linear length."
+    },
+    {
+      "source": "mlvinylshop",
+      "listing_key": "ML:glitter-61x1",
+      "external_id": null,
+      "model": "VE-glitter-vinyl",
+      "name": "Glitter adhesive vinyl",
+      "category": "Print media",
+      "unit": "sqft",
+      "spec": {
+        "type": "Glitter adhesive vinyl",
+        "finish": "Glitter"
+      },
+      "group": "61 cm × 1 m",
+      "attrs": {
+        "width": 61,
+        "width_unit": "cm",
+        "length": 1,
+        "length_unit": "m",
+        "finish": "Glitter"
+      },
+      "qty": 6.565985,
+      "price": 230,
+      "pack": "One roll · 61 cm × 1 m",
+      "currency": "MXN",
+      "seller": "VinileSe Imprimibles",
+      "tax": null,
+      "detail": "category",
+      "note": "Price per roll; cost denominator is calculated area, not linear length."
+    },
+    {
+      "source": "mlvinylshop",
+      "listing_key": "ML:inkjet-htv-a4-10",
+      "external_id": null,
+      "model": "VE-inkjet-HTV",
+      "name": "Inkjet-printable heat transfer vinyl",
+      "category": "Print media",
+      "unit": "sheet",
+      "spec": {
+        "type": "Printable heat transfer vinyl",
+        "color": "White"
+      },
+      "group": "A4 · White",
+      "attrs": {
+        "size": "A4",
+        "color": "White"
+      },
+      "qty": 10,
+      "price": 615,
+      "pack": "Pack of 10 sheets",
+      "currency": "MXN",
+      "seller": "VinileSe Imprimibles",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlvinylshop",
+      "listing_key": "ML:laser-matte-a4-10",
+      "external_id": null,
+      "model": "VE-laser-adhesive",
+      "name": "Laser-printable adhesive vinyl",
+      "category": "Print media",
+      "unit": "sheet",
+      "spec": {
+        "type": "Laser printable adhesive vinyl",
+        "finish": "Matte"
+      },
+      "group": "A4 · Matte White",
+      "attrs": {
+        "size": "A4",
+        "color": "White",
+        "finish": "Matte"
+      },
+      "qty": 10,
+      "price": 380,
+      "pack": "Pack of 10 sheets",
+      "currency": "MXN",
+      "seller": "VinileSe Imprimibles",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlvinyl",
+      "listing_key": "ML:inkjet-gloss-60x10",
+      "external_id": null,
+      "model": "Generic-inkjet-gloss-roll",
+      "name": "Inkjet printable glossy adhesive vinyl",
+      "category": "Print media",
+      "unit": "sqft",
+      "spec": {
+        "type": "Inkjet printable adhesive vinyl",
+        "finish": "Glossy"
+      },
+      "group": "60 cm × 10 m",
+      "attrs": {
+        "width": 60,
+        "width_unit": "cm",
+        "length": 10,
+        "length_unit": "m",
+        "finish": "Glossy"
+      },
+      "qty": 64.583463,
+      "price": 891,
+      "pack": "One roll · 60 cm × 10 m",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlvinyl",
+      "listing_key": "ML:inkjet-matte-60x10",
+      "external_id": null,
+      "model": "Generic-inkjet-matte-roll",
+      "name": "Inkjet printable matte adhesive vinyl",
+      "category": "Print media",
+      "unit": "sqft",
+      "spec": {
+        "type": "Inkjet printable adhesive vinyl",
+        "finish": "Matte"
+      },
+      "group": "60 cm × 10 m · PET liner",
+      "attrs": {
+        "width": 60,
+        "width_unit": "cm",
+        "length": 10,
+        "length_unit": "m",
+        "finish": "Matte",
+        "liner": "PET"
+      },
+      "qty": 64.583463,
+      "price": 702,
+      "pack": "One roll · 60 cm × 10 m",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlvinyl",
+      "listing_key": "ML:matte-61x30",
+      "external_id": null,
+      "model": "Generic-print-matte-roll",
+      "name": "Printable matte adhesive vinyl",
+      "category": "Print media",
+      "unit": "sqft",
+      "spec": {
+        "type": "Printable adhesive vinyl",
+        "finish": "Matte"
+      },
+      "group": "61 cm × 30 m",
+      "attrs": {
+        "width": 61,
+        "width_unit": "cm",
+        "length": 30,
+        "length_unit": "m",
+        "finish": "Matte"
+      },
+      "qty": 196.979561,
+      "price": 1899,
+      "pack": "One roll · 61 cm × 30 m",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "Ink compatibility must be verified."
+    },
+    {
+      "source": "mlcoro",
+      "listing_key": "ML:white-61x122-2",
+      "external_id": null,
+      "model": "Corrugated-plastic",
+      "name": "Corrugated plastic board (Coroplast type)",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "material": "Corrugated plastic",
+        "type": "Rigid sheet"
+      },
+      "group": "61 × 122 cm · White · thickness unconfirmed",
+      "attrs": {
+        "width": 61,
+        "height": 122,
+        "measurement_unit": "cm",
+        "dimensions": "61 × 122 cm",
+        "color_group": "White"
+      },
+      "qty": 2,
+      "price": 219,
+      "pack": "Pack of 2 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "Verify grade, actual color and flute direction before production."
+    },
+    {
+      "source": "mlcoro",
+      "listing_key": "ML:white-61x122-4",
+      "external_id": null,
+      "model": "Corrugated-plastic",
+      "name": "Corrugated plastic board (Coroplast type)",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "material": "Corrugated plastic",
+        "type": "Rigid sheet"
+      },
+      "group": "61 × 122 cm · White · 4 mm",
+      "attrs": {
+        "width": 61,
+        "height": 122,
+        "measurement_unit": "cm",
+        "dimensions": "61 × 122 cm",
+        "color_group": "White",
+        "thickness": "4 mm"
+      },
+      "qty": 4,
+      "price": 374,
+      "pack": "Pack of 4 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "Verify grade, actual color and flute direction before production."
+    },
+    {
+      "source": "mlcoro",
+      "listing_key": "ML:white-61x122-6",
+      "external_id": null,
+      "model": "Corrugated-plastic",
+      "name": "Corrugated plastic board (Coroplast type)",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "material": "Corrugated plastic",
+        "type": "Rigid sheet"
+      },
+      "group": "61 × 122 cm · White · 4 mm",
+      "attrs": {
+        "width": 61,
+        "height": 122,
+        "measurement_unit": "cm",
+        "dimensions": "61 × 122 cm",
+        "color_group": "White",
+        "thickness": "4 mm"
+      },
+      "qty": 6,
+      "price": 569,
+      "pack": "Pack of 6 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "Verify grade, actual color and flute direction before production."
+    },
+    {
+      "source": "mlcoro",
+      "listing_key": "ML:white-40x80-3",
+      "external_id": null,
+      "model": "Corrugated-plastic",
+      "name": "Corrugated plastic board (Coroplast type)",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "material": "Corrugated plastic",
+        "type": "Rigid sheet"
+      },
+      "group": "40 × 80 cm · White · 4 mm",
+      "attrs": {
+        "width": 40,
+        "height": 80,
+        "measurement_unit": "cm",
+        "dimensions": "40 × 80 cm",
+        "color_group": "White",
+        "thickness": "4 mm"
+      },
+      "qty": 3,
+      "price": 299,
+      "pack": "Pack of 3 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "Verify grade, actual color and flute direction before production."
+    },
+    {
+      "source": "mlcoro",
+      "listing_key": "ML:colors-60x120-2",
+      "external_id": null,
+      "model": "Corrugated-plastic",
+      "name": "Corrugated plastic board (Coroplast type)",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "material": "Corrugated plastic",
+        "type": "Rigid sheet"
+      },
+      "group": "60 × 120 cm · Color selection · 4 mm",
+      "attrs": {
+        "width": 60,
+        "height": 120,
+        "measurement_unit": "cm",
+        "dimensions": "60 × 120 cm",
+        "color_group": "Color selection",
+        "thickness": "4 mm"
+      },
+      "qty": 2,
+      "price": 449.1,
+      "pack": "Pack of 2 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": "Verify grade, actual color and flute direction before production."
+    },
+    {
+      "source": "mlacrylic",
+      "listing_key": "ML:cm-30x30-1",
+      "external_id": null,
+      "model": "CM-clear-acrylic-3",
+      "name": "Color Make · Clear acrylic sheet 3 mm",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Color Make",
+        "material": "Acrylic",
+        "thickness": "3 mm",
+        "color": "Clear"
+      },
+      "group": "30 × 30 cm · Clear",
+      "attrs": {
+        "width": 30,
+        "height": 30,
+        "measurement_unit": "cm",
+        "dimensions": "30 × 30 cm",
+        "color": "Clear",
+        "thickness": "3 mm"
+      },
+      "qty": 1,
+      "price": 110,
+      "pack": "Pack of 1 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlacrylic",
+      "listing_key": "ML:generic-20x10-10",
+      "external_id": null,
+      "model": "Generic-clear-acrylic-3",
+      "name": "Clear acrylic sheet 3 mm",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "material": "Acrylic",
+        "thickness": "3 mm",
+        "color": "Clear"
+      },
+      "group": "20 × 10 cm · Clear",
+      "attrs": {
+        "width": 20,
+        "height": 10,
+        "measurement_unit": "cm",
+        "dimensions": "20 × 10 cm",
+        "color": "Clear",
+        "thickness": "3 mm"
+      },
+      "qty": 10,
+      "price": 109.72,
+      "pack": "Pack of 10 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlacrylic",
+      "listing_key": "ML:cm-40x60-3",
+      "external_id": null,
+      "model": "CM-clear-acrylic-3",
+      "name": "Color Make · Clear acrylic sheet 3 mm",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Color Make",
+        "material": "Acrylic",
+        "thickness": "3 mm",
+        "color": "Clear"
+      },
+      "group": "40 × 60 cm · Clear",
+      "attrs": {
+        "width": 40,
+        "height": 60,
+        "measurement_unit": "cm",
+        "dimensions": "40 × 60 cm",
+        "color": "Clear",
+        "thickness": "3 mm"
+      },
+      "qty": 3,
+      "price": 599,
+      "pack": "Pack of 3 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlacrylic",
+      "listing_key": "ML:cm-30x40-6",
+      "external_id": null,
+      "model": "CM-clear-acrylic-3",
+      "name": "Color Make · Clear acrylic sheet 3 mm",
+      "category": "Rigid substrates",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Color Make",
+        "material": "Acrylic",
+        "thickness": "3 mm",
+        "color": "Clear"
+      },
+      "group": "30 × 40 cm · Clear",
+      "attrs": {
+        "width": 30,
+        "height": 40,
+        "measurement_unit": "cm",
+        "dimensions": "30 × 40 cm",
+        "color": "Clear",
+        "thickness": "3 mm"
+      },
+      "qty": 6,
+      "price": 499,
+      "pack": "Pack of 6 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlmagnet",
+      "listing_key": "ML:grafimag-15m",
+      "external_id": null,
+      "model": "Grafimag-flex-30",
+      "name": "Grafimag · Flexible magnetic sheet roll",
+      "category": "Print media",
+      "unit": "sqft",
+      "spec": {
+        "brand": "Grafimag",
+        "type": "Flexible magnet",
+        "thickness": "Caliber 30 (as listed)"
+      },
+      "group": "61 cm × 15 m",
+      "attrs": {
+        "width": 61,
+        "width_unit": "cm",
+        "length": 15,
+        "length_unit": "m"
+      },
+      "qty": 98.48978,
+      "price": 2400,
+      "pack": "One roll · 61 cm × 15 m",
+      "currency": "MXN",
+      "seller": "AVANCE",
+      "tax": null,
+      "detail": "category",
+      "note": "Verify surface finish/adhesive backing and thickness units; area derived from listed dimensions."
+    },
+    {
+      "source": "mlmagnet",
+      "listing_key": "ML:grafimag-5m",
+      "external_id": null,
+      "model": "Grafimag-flex-30",
+      "name": "Grafimag · Flexible magnetic sheet roll",
+      "category": "Print media",
+      "unit": "sqft",
+      "spec": {
+        "brand": "Grafimag",
+        "type": "Flexible magnet",
+        "thickness": "Caliber 30 (as listed)"
+      },
+      "group": "61 cm × 5 m",
+      "attrs": {
+        "width": 61,
+        "width_unit": "cm",
+        "length": 5,
+        "length_unit": "m"
+      },
+      "qty": 32.829927,
+      "price": 951.5,
+      "pack": "One roll · 61 cm × 5 m",
+      "currency": "MXN",
+      "seller": "AVANCE",
+      "tax": null,
+      "detail": "category",
+      "note": "Verify surface finish/adhesive backing and thickness units; area derived from listed dimensions."
+    },
+    {
+      "source": "mlkoozie",
+      "listing_key": "ML:bryxent-20-black",
+      "external_id": null,
+      "model": "BRYXENT-neoprene-can",
+      "name": "BRYXENT · Foldable neoprene can sleeve",
+      "category": "Drinkware",
+      "unit": "piece",
+      "spec": {
+        "brand": "BRYXENT",
+        "material": "Neoprene",
+        "type": "Customizable can sleeve"
+      },
+      "group": "355 mL · Black",
+      "attrs": {
+        "capacity": "355 mL",
+        "color": "Black"
+      },
+      "qty": 20,
+      "price": 229.08,
+      "pack": "Pack of 20 sleeves",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlbags",
+      "listing_key": "ML:triche-18x25-100",
+      "external_id": null,
+      "model": "Triche-clear-adhesive",
+      "name": "Trichê · Clear self-adhesive packaging bags",
+      "category": "Packaging",
+      "unit": "piece",
+      "spec": {
+        "brand": "Trichê",
+        "material": "Clear plastic (listing describes cellophane)",
+        "closure": "Adhesive",
+        "color": "Clear"
+      },
+      "group": "18 × 25 cm",
+      "attrs": {
+        "width": 18,
+        "height": 25,
+        "measurement_unit": "cm",
+        "dimensions": "18 × 25 cm",
+        "closure": "Adhesive",
+        "color": "Clear"
+      },
+      "qty": 100,
+      "price": 82,
+      "pack": "Pack of 100 bags",
+      "currency": "MXN",
+      "seller": "ROVZ",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlbags",
+      "listing_key": "ML:triche-13x20-200",
+      "external_id": null,
+      "model": "Triche-clear-adhesive",
+      "name": "Trichê · Clear self-adhesive packaging bags",
+      "category": "Packaging",
+      "unit": "piece",
+      "spec": {
+        "brand": "Trichê",
+        "material": "Clear plastic (listing describes cellophane)",
+        "closure": "Adhesive",
+        "color": "Clear"
+      },
+      "group": "13 × 20 cm",
+      "attrs": {
+        "width": 13,
+        "height": 20,
+        "measurement_unit": "cm",
+        "dimensions": "13 × 20 cm",
+        "closure": "Adhesive",
+        "color": "Clear"
+      },
+      "qty": 200,
+      "price": 93.38,
+      "pack": "Pack of 200 bags",
+      "currency": "MXN",
+      "seller": "ROVZ",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlbags",
+      "listing_key": "ML:triche-7x15-100",
+      "external_id": null,
+      "model": "Triche-clear-adhesive",
+      "name": "Trichê · Clear self-adhesive packaging bags",
+      "category": "Packaging",
+      "unit": "piece",
+      "spec": {
+        "brand": "Trichê",
+        "material": "Clear plastic (listing describes cellophane)",
+        "closure": "Adhesive",
+        "color": "Clear"
+      },
+      "group": "7 × 15 cm",
+      "attrs": {
+        "width": 7,
+        "height": 15,
+        "measurement_unit": "cm",
+        "dimensions": "7 × 15 cm",
+        "closure": "Adhesive",
+        "color": "Clear"
+      },
+      "qty": 100,
+      "price": 49.32,
+      "pack": "Pack of 100 bags",
+      "currency": "MXN",
+      "seller": "ROVZ",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlbags",
+      "listing_key": "ML:triche-11x15-100",
+      "external_id": null,
+      "model": "Triche-clear-side-seal",
+      "name": "Trichê · Clear side-seal packaging bags",
+      "category": "Packaging",
+      "unit": "piece",
+      "spec": {
+        "brand": "Trichê",
+        "material": "Clear plastic (listing describes cellophane)",
+        "closure": "Side seal",
+        "color": "Clear"
+      },
+      "group": "11 × 15 cm",
+      "attrs": {
+        "width": 11,
+        "height": 15,
+        "measurement_unit": "cm",
+        "dimensions": "11 × 15 cm",
+        "closure": "Side seal",
+        "color": "Clear"
+      },
+      "qty": 100,
+      "price": 56.85,
+      "pack": "Pack of 100 bags",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlbags",
+      "listing_key": "ML:triche-10x25-100",
+      "external_id": null,
+      "model": "Triche-clear-side-seal",
+      "name": "Trichê · Clear side-seal packaging bags",
+      "category": "Packaging",
+      "unit": "piece",
+      "spec": {
+        "brand": "Trichê",
+        "material": "Clear plastic (listing describes cellophane)",
+        "closure": "Side seal",
+        "color": "Clear"
+      },
+      "group": "10 × 25 cm",
+      "attrs": {
+        "width": 10,
+        "height": 25,
+        "measurement_unit": "cm",
+        "dimensions": "10 × 25 cm",
+        "closure": "Side seal",
+        "color": "Clear"
+      },
+      "qty": 100,
+      "price": 44.42,
+      "pack": "Pack of 100 bags",
+      "currency": "MXN",
+      "seller": "ROVZ",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlcard",
+      "listing_key": "ML:royal-300-tabloid-100",
+      "external_id": null,
+      "model": "Royal-cover-300",
+      "name": "Royal · Cover cardstock 300 g",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Royal",
+        "type": "Cover cardstock",
+        "weight": "300 g (listing)"
+      },
+      "group": "Tabloid",
+      "attrs": {
+        "size": "Tabloid"
+      },
+      "qty": 100,
+      "price": 330,
+      "pack": "Pack of 100 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlsnap",
+      "listing_key": "ML:snap-opalina-220-100",
+      "external_id": null,
+      "model": "SnapMex-opalina-220",
+      "name": "SnapMex · White opaline cardstock 220 g",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "SnapMex",
+        "type": "Opaline cardstock",
+        "weight": "220 g (listing)"
+      },
+      "group": "Letter · White",
+      "attrs": {
+        "size": "Letter",
+        "color": "White"
+      },
+      "qty": 100,
+      "price": 148.99,
+      "pack": "Pack of 100 sheets",
+      "currency": "MXN",
+      "seller": "SnapMex",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlcard",
+      "listing_key": "ML:aco-opalina-250-100",
+      "external_id": null,
+      "model": "ACO-opalina-250",
+      "name": "ACO · White opaline cardstock 250 g",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "ACO",
+        "type": "Opaline cardstock",
+        "weight": "250 g (listing)"
+      },
+      "group": "Letter · White",
+      "attrs": {
+        "size": "Letter",
+        "color": "White"
+      },
+      "qty": 100,
+      "price": 240,
+      "pack": "Pack of 100 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlcard",
+      "listing_key": "ML:diem-pearl-110-100",
+      "external_id": null,
+      "model": "DIEM-pearl-opalina",
+      "name": "DIEM · Pearlescent opaline cardstock 110 g",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "DIEM",
+        "type": "Opaline cardstock",
+        "finish": "Pearlescent",
+        "weight": "110 g (listing)"
+      },
+      "group": "Letter · Color selection",
+      "attrs": {
+        "size": "Letter",
+        "finish": "Pearlescent"
+      },
+      "qty": 100,
+      "price": 285,
+      "pack": "Pack of 100 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlcard",
+      "listing_key": "ML:vangogh-mirror-230-red-10",
+      "external_id": null,
+      "model": "VanGogh-mirror-230",
+      "name": "Van Gogh · Mirror metallic cardstock 230 g",
+      "category": "Paper / NCR",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Van Gogh",
+        "type": "Metallic cardstock",
+        "finish": "Mirror",
+        "weight": "230 g (listing)"
+      },
+      "group": "50 × 65 cm · Red",
+      "attrs": {
+        "width": 50,
+        "height": 65,
+        "measurement_unit": "cm",
+        "dimensions": "50 × 65 cm",
+        "color": "Red",
+        "finish": "Mirror"
+      },
+      "qty": 10,
+      "price": 298.5,
+      "pack": "Pack of 10 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlcard",
+      "listing_key": "ML:foamymex-plain-45x60-black-10",
+      "external_id": null,
+      "model": "Foamymex-plain",
+      "name": "Foamymex · Plain craft foam sheet",
+      "category": "Event supplies",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Foamymex",
+        "material": "Craft foam",
+        "finish": "Plain"
+      },
+      "group": "45 × 60 cm · Black",
+      "attrs": {
+        "width": 45,
+        "height": 60,
+        "measurement_unit": "cm",
+        "dimensions": "45 × 60 cm",
+        "color": "Black"
+      },
+      "qty": 10,
+      "price": 85.92,
+      "pack": "Pack of 10 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlcard",
+      "listing_key": "ML:foamymex-plain-45x60-pink-10",
+      "external_id": null,
+      "model": "Foamymex-plain",
+      "name": "Foamymex · Plain craft foam sheet",
+      "category": "Event supplies",
+      "unit": "sheet",
+      "spec": {
+        "brand": "Foamymex",
+        "material": "Craft foam",
+        "finish": "Plain"
+      },
+      "group": "45 × 60 cm · Pastel pink",
+      "attrs": {
+        "width": 45,
+        "height": 60,
+        "measurement_unit": "cm",
+        "dimensions": "45 × 60 cm",
+        "color": "Pastel pink"
+      },
+      "qty": 10,
+      "price": 85.92,
+      "pack": "Pack of 10 sheets",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlsnap",
+      "listing_key": "ML:snap-glitter-56x43-10",
+      "external_id": null,
+      "model": "SnapMex-glitter-foam",
+      "name": "SnapMex · Glitter craft foam sheet",
+      "category": "Event supplies",
+      "unit": "sheet",
+      "spec": {
+        "brand": "SnapMex",
+        "material": "Craft foam",
+        "finish": "Glitter"
+      },
+      "group": "56 × 43 cm · Color selection",
+      "attrs": {
+        "width": 56,
+        "height": 43,
+        "measurement_unit": "cm",
+        "dimensions": "56 × 43 cm",
+        "finish": "Glitter"
+      },
+      "qty": 10,
+      "price": 179,
+      "pack": "Pack of 10 sheets",
+      "currency": "MXN",
+      "seller": "SnapMex",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlmouse",
+      "listing_key": "ML:cm-mouse-rect-20",
+      "external_id": null,
+      "model": "CM-mouse-rect",
+      "name": "Color Make · Rectangular sublimation mouse pad",
+      "category": "Event supplies",
+      "unit": "piece",
+      "spec": {
+        "brand": "Color Make",
+        "shape": "Rectangular",
+        "type": "Sublimation blank"
+      },
+      "group": "White · Dimensions not confirmed",
+      "attrs": {
+        "color": "White"
+      },
+      "qty": 20,
+      "price": 399,
+      "pack": "Pack of 20 pads",
+      "currency": "MXN",
+      "seller": "Papira",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlmouse",
+      "listing_key": "ML:cm-mouse-rect-10",
+      "external_id": null,
+      "model": "CM-mouse-rect",
+      "name": "Color Make · Rectangular sublimation mouse pad",
+      "category": "Event supplies",
+      "unit": "piece",
+      "spec": {
+        "brand": "Color Make",
+        "shape": "Rectangular",
+        "type": "Sublimation blank"
+      },
+      "group": "White · Dimensions not confirmed",
+      "attrs": {
+        "color": "White"
+      },
+      "qty": 10,
+      "price": 199,
+      "pack": "Pack of 10 pads",
+      "currency": "MXN",
+      "seller": "Papira",
+      "tax": null,
+      "detail": "category",
+      "note": "Verify same dimensions and surface as 20-pack."
+    },
+    {
+      "source": "mlsublimarts",
+      "listing_key": "ML:sublimarts-mouse-22x18-12",
+      "external_id": null,
+      "model": "SUBLIMARTS-mouse-neoprene",
+      "name": "Sublimarts · Neoprene sublimation mouse pad",
+      "category": "Event supplies",
+      "unit": "piece",
+      "spec": {
+        "brand": "Sublimarts",
+        "material": "Neoprene",
+        "type": "Sublimation blank"
+      },
+      "group": "22 × 18 cm · White",
+      "attrs": {
+        "width": 22,
+        "height": 18,
+        "measurement_unit": "cm",
+        "dimensions": "22 × 18 cm",
+        "color": "White"
+      },
+      "qty": 12,
+      "price": 356,
+      "pack": "Pack of 12 pads",
+      "currency": "MXN",
+      "seller": "Sublimarts",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlsublimarts",
+      "listing_key": "ML:sublimarts-mouse-19.5x23.5-10",
+      "external_id": null,
+      "model": "SUBLIMARTS-mouse-neoprene",
+      "name": "Sublimarts · Neoprene sublimation mouse pad",
+      "category": "Event supplies",
+      "unit": "piece",
+      "spec": {
+        "brand": "Sublimarts",
+        "material": "Neoprene",
+        "type": "Sublimation blank"
+      },
+      "group": "19.5 × 23.5 cm · White",
+      "attrs": {
+        "width": 19.5,
+        "height": 23.5,
+        "measurement_unit": "cm",
+        "dimensions": "19.5 × 23.5 cm",
+        "color": "White"
+      },
+      "qty": 10,
+      "price": 639,
+      "pack": "Pack of 10 pads",
+      "currency": "MXN",
+      "seller": "Sublimarts",
+      "tax": null,
+      "detail": "category",
+      "note": null
+    },
+    {
+      "source": "mlinsumos",
+      "listing_key": "ML:heart-keychain-15",
+      "external_id": null,
+      "model": "Generic-heart-sublimation-keychain",
+      "name": "Heart-shaped sublimation keychain",
+      "category": "Event supplies",
+      "unit": "piece",
+      "spec": {
+        "shape": "Heart",
+        "type": "Sublimation blank"
+      },
+      "group": "Heart · Material not confirmed",
+      "attrs": {
+        "shape": "Heart"
+      },
+      "qty": 15,
+      "price": 294,
+      "pack": "Pack of 15 keychains",
+      "currency": "MXN",
+      "seller": null,
+      "tax": null,
+      "detail": "category",
+      "note": null
+    }
+  ]
+}
