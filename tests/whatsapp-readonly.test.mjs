@@ -1,0 +1,14 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {webcrypto,createHmac} from 'node:crypto';
+import {normalize,validSignature} from '../supabase/functions/whatsapp-webhook/core.mjs';
+globalThis.crypto??=webcrypto;
+const config={phoneId:'p1',wabaId:'w1',historyEnabled:false};
+const msg={id:'m1',from:'15550001234',timestamp:'1787000000',type:'text',text:{body:'QA message'}};
+const event=(field,value,phone='p1',waba='w1')=>({object:'whatsapp_business_account',entry:[{id:waba,changes:[{field,value:{metadata:{phone_number_id:phone,display_phone_number:'15550009999'},...value}}]}]});
+test('incoming and retry within one payload',()=>{let a=normalize(event('messages',{messages:[msg,msg]}),config);assert.equal(a.length,1);assert.equal(a[0].direction,'inbound');assert.equal(a[0].body,'QA message')});
+test('app echo is outgoing',()=>{const m={...msg,to:'15550001234',from:'15550009999'};const [a]=normalize(event('smb_message_echoes',{message_echoes:[m]}),config);assert.equal(a.peer_id,m.to);assert.equal(a.direction,'outbound')});
+test('wrong account or line and status-only payload are ignored',()=>{assert.deepEqual(normalize(event('messages',{messages:[msg]},'p2'),config),[]);assert.deepEqual(normalize(event('messages',{messages:[msg]},'p1','w2'),config),[]);assert.deepEqual(normalize(event('messages',{statuses:[{id:'m1'}]}),config),[])});
+test('history is disabled by default',()=>{const e=event('history',{history:[{threads:[{id:msg.from,messages:[msg]}]}]});assert.deepEqual(normalize(e,config),[]);assert.equal(normalize(e,{...config,historyEnabled:true})[0].direction,'inbound')});
+test('unsupported mutation events are not new messages',()=>assert.deepEqual(normalize(event('messages',{messages:[{...msg,type:'revoke'}]}),config),[]));
+test('HMAC rejects tampered or missing signature',async()=>{const body=new TextEncoder().encode('test');const h='sha256='+createHmac('sha256','secret').update(body).digest('hex');assert.equal(await validSignature(body,h,'secret'),true);assert.equal(await validSignature(new TextEncoder().encode('tampered'),h,'secret'),false);assert.equal(await validSignature(body,null,'secret'),false)});
