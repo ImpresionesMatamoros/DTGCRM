@@ -128,7 +128,7 @@ begin
   if auth.uid() is null or not exists(select 1 from public.mfg_cost_approvers where user_id=auth.uid()) then raise exception 'Solo un aprobador puede cambiar el costo de adquisición'; end if;
   select * into strict q from public.mfg_acquisition_quotes where id=new.acquisition_quote_id;
   expected_sku=coalesce(q.supplier_sku,'INT:'||q.variant_id::text);
-  if new.variant_id<>q.variant_id or new.supplier_id<>q.supplier_id or new.supplier_sku<>expected_sku or new.pack_qty<>q.purchase_qty or new.pack_price is distinct from q.landed_total_usd or new.reference_only or new.sku_kind<>case when q.supplier_sku is null then 'internal' else 'supplier' end then raise exception 'El costo debe coincidir con la adquisición aprobada'; end if;
+  if new.variant_id<>q.variant_id or new.supplier_id<>q.supplier_id or new.supplier_sku<>expected_sku or new.pack_qty<>q.purchase_qty or new.pack_price is distinct from q.landed_total_usd or new.reference_only or new.sku_kind<>(case when q.supplier_sku is null then 'internal' else 'supplier' end) then raise exception 'El costo debe coincidir con la adquisición aprobada'; end if;
  end if;
  return new;
 end $fn$;
